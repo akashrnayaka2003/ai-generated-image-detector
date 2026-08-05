@@ -63,8 +63,8 @@ Ratios are configurable (in pre-split mode the dataset's own folders are used
 instead):
 
 ```matlab
-cfg.trainRatio = 0.80;   % validation = cfg.valRatio, test = remainder
-cfg.valRatio   = 0.10;
+cfg.trainRatio = 0.75;   % validation = cfg.valRatio, test = remainder
+cfg.valRatio   = 0.15;
 ```
 
 How each split is used:
