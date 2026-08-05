@@ -1,0 +1,31 @@
+=============================================================
+ HANDCRAFTED-ONLY experiment  (no ResNet / no hybrid)
+ Dataset : D:\140k_real_fake_faces\real_vs_fake\real-vs-fake\train
+ Cap/class: 8000
+=============================================================
+Single-folder dataset; performing internal split.
+Train: 12800 | Validation: 1600 | Test: 1600 images
+Train class balance:
+    Label    Count
+    _____    _____
+
+    AI       6400 
+    Real     6400 
+
+
+Extracting handcrafted features (train) ...
+   ... 640 / 12800 images (5%)
+   ... 1280 / 12800 images (10%)
+   ... 1920 / 12800 images (15%)
+   ... 2560 / 12800 images (20%)
+   ... 3200 / 12800 images (25%)
+   ... 3840 / 12800 images (30%)
+   ... 4480 / 12800 images (35%)
+   ... 5120 / 12800 images (40%)
+   ... 5760 / 12800 images (45%)
+   ... 6400 / 12800 images (50%)
+   ... 7040 / 12800 images (55%)
+   ... 7680 / 12800 images (60%)
+   ... 8320 / 12800 images (65%)
+   ... 8960 / 12800 images (70%)
+   ... 9600 / 12800 images (75%)

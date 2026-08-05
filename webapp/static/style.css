@@ -1,0 +1,256 @@
+/* =========================================================================
+   style.css  —  Clean, minimal, responsive UI (no CSS libraries)
+   ========================================================================= */
+
+/* ----- Design tokens (CSS variables) ----- */
+:root {
+  --bg:          #eef2f7;   /* page background */
+  --card-bg:     #ffffff;   /* white card */
+  --ink:         #1f2733;   /* primary text */
+  --muted:       #6b7685;   /* secondary text */
+  --border:      #d8dee8;   /* subtle borders */
+  --accent:      #3b6ef5;   /* links / focus / fills */
+  --green:       #1f9d55;   /* Real */
+  --green-bg:    #e6f6ec;
+  --red:         #e0413c;   /* AI-Generated */
+  --red-bg:      #fdeaea;
+  --radius:      14px;
+  --shadow:      0 10px 30px rgba(18, 38, 63, 0.08);
+}
+
+/* ----- Reset-ish base ----- */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+               Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* ----- Header ----- */
+.site-header {
+  text-align: center;
+  padding: 36px 20px 8px;
+}
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(1.4rem, 4vw, 2rem);   /* scales with viewport */
+  letter-spacing: -0.01em;
+}
+.subtitle {
+  max-width: 620px;
+  margin: 10px auto 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ----- Layout container ----- */
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+
+/* ----- White card ----- */
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+/* ----- Drag-and-drop zone ----- */
+.drop-zone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 40px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease;
+  outline: none;
+}
+.drop-zone:hover,
+.drop-zone:focus-visible {
+  border-color: var(--accent);
+  background: #f5f8ff;
+}
+/* highlighted state while a file is dragged over the zone (toggled in JS) */
+.drop-zone.dragover {
+  border-color: var(--accent);
+  background: #eef3ff;
+}
+.drop-icon {
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.drop-text { margin: 4px 0; font-size: 1.05rem; }
+.drop-sub  { margin: 2px 0; color: var(--muted); }
+.drop-hint { margin: 10px 0 0; color: var(--muted); font-size: 0.8rem; }
+.link { color: var(--accent); text-decoration: underline; }
+
+/* ----- Image preview ----- */
+.preview-wrap { text-align: center; }
+.preview-img {
+  max-width: 100%;
+  max-height: 320px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.reset-btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 9px 16px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--ink);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.15s ease;
+}
+.reset-btn:hover { background: #f1f4f9; }
+
+/* ----- Loader / spinner ----- */
+.loader {
+  text-align: center;
+  padding: 28px 0 8px;
+  color: var(--muted);
+}
+.spinner {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 12px;
+  border: 4px solid #e3e8f0;
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ----- Error box ----- */
+.error-box {
+  margin-top: 18px;
+  padding: 12px 14px;
+  background: var(--red-bg);
+  color: var(--red);
+  border: 1px solid #f3c7c5;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+/* ----- Results ----- */
+.result { margin-top: 24px; }
+
+.verdict-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.verdict-label { font-weight: 600; }
+
+/* Badge — base; colour applied via .badge-real / .badge-ai */
+.badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  background: #eceff4;
+  color: var(--muted);
+}
+.badge-real { background: var(--green-bg); color: var(--green); }
+.badge-ai   { background: var(--red-bg);   color: var(--red);   }
+
+/* Demo / mock-mode notice */
+.mock-note {
+  margin: -8px 0 16px;
+  padding: 8px 12px;
+  background: #fff7e6;
+  color: #9a6b00;
+  border: 1px solid #ffe1a8;
+  border-radius: 8px;
+  font-size: 0.82rem;
+}
+
+/* Confidence bar */
+.confidence-block { margin-bottom: 22px; }
+.confidence-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.confidence-track {
+  height: 14px;
+  background: #eceff4;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.confidence-fill {
+  height: 100%;
+  width: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 0.6s ease;        /* animate the fill on update */
+}
+.confidence-fill.fill-real { background: var(--green); }
+.confidence-fill.fill-ai   { background: var(--red);   }
+
+/* Pipeline table */
+.pipeline-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.pipeline-table th,
+.pipeline-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+.pipeline-table th {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.pipeline-table tr:last-child td { border-bottom: none; }
+
+/* small coloured pill for each pipeline's verdict */
+.pill {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.82rem;
+  background: #eceff4;
+  color: var(--muted);
+}
+.pill-real { background: var(--green-bg); color: var(--green); }
+.pill-ai   { background: var(--red-bg);   color: var(--red);   }
+
+/* ----- Footer ----- */
+.site-footer {
+  text-align: center;
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* ----- Utility ----- */
+.hidden { display: none !important; }
+
+/* ----- Responsive tweaks for small screens ----- */
+@media (max-width: 480px) {
+  .card { padding: 16px; }
+  .drop-zone { padding: 28px 12px; }
+  .pipeline-table th, .pipeline-table td { padding: 8px 8px; }
+}

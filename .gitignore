@@ -1,0 +1,31 @@
+# Training data: stored locally outside this repository
+dataset/
+
+# Trained MATLAB models are generated locally and exceed GitHub's file-size limit
+models/
+
+# MATLAB Compiler output is generated locally; detect.exe also exceeds GitHub's file-size limit
+webapp/matlab_model/*.exe
+webapp/matlab_model/*.ctf
+webapp/matlab_model/*.dll
+webapp/matlab_model/*.lib
+webapp/matlab_model/*.zip
+
+# Web-app runtime files
+webapp/uploads/
+webapp/__pycache__/
+webapp/**/*.py[cod]
+
+# MATLAB editor/runtime files
+*.asv
+*.mex*
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

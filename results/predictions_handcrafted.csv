@@ -1,0 +1,1601 @@
+File,Predicted,Score_AI,TrueLabel
+test_dataset/ai/syn_0.5_12_00437a3fe61b40499d1daaf7d62f4a67.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_0091fe7bad9645b9925e836eced05ba6.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_0093d8f365164690b8527a0da58e5e7c.jpg,AI,0.675,AI
+test_dataset/ai/syn_0.5_12_0095a535e31848509e68370e1cc2a6e9.jpg,Real,0.385,AI
+test_dataset/ai/syn_0.5_12_0271dfcb5f0c4183a9652251c2b3b74d.jpg,AI,0.595,AI
+test_dataset/ai/syn_0.5_12_037be15afed4452281c1c849755d4e72.jpg,Real,0.285,AI
+test_dataset/ai/syn_0.5_12_038da08eeea546a891e22b61e18245fc.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_038f01ab7b7d438f9ab40c576694d23c.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_0426d3f2d940475d93feaa16e4cb2339.jpg,AI,0.595,AI
+test_dataset/ai/syn_0.5_12_045a76a4c4624155be56360c28344877.jpg,AI,0.855,AI
+test_dataset/ai/syn_0.5_12_0465d242b6b44db08e38cc312a918681.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_046a2e4fd5bb442d82d3fc866c5e214e.jpg,AI,0.775,AI
+test_dataset/ai/syn_0.5_12_050b3df2a5354b8eac4c3b112a84f2e4.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_051d1a4cc4e640b18601a26b227ef7e8.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_052c01ac30074ac68cb14ca7de57e81c.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_054b299712c64780a82437ea78bddbef.jpg,AI,0.52,AI
+test_dataset/ai/syn_0.5_12_055f05393bf4494bbfd31556978e9725.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_058d38eeacc84a3ca17e31bd9718152d.jpg,Real,0.475,AI
+test_dataset/ai/syn_0.5_12_063f8e5509714883bac4fb2ae700a7be.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_067caa963456432498106ddda355f3ce.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_068c6521d6ed4bd2b104c3159914feea.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_071d15ca4b8c496da0b873d61f2db069.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_074e69095b524cfa8e263d93f054584a.jpg,AI,0.83,AI
+test_dataset/ai/syn_0.5_12_074efce7eacf4bd7b840c4f981d4aea0.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_076e4f278c934f418ae06a8a4a5171ae.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_076eb47729074dddbaa09ad8b520878d.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_077cc78b987946e8aa0f95aea13b0ce2.jpg,AI,0.7,AI
+test_dataset/ai/syn_0.5_12_078efb12990449e1bb64c96dcba4ffb7.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_079de1a94ccc41cf9613638c6f4a62a9.jpg,Real,0.485,AI
+test_dataset/ai/syn_0.5_12_080c9185df8b4a2ab39aa5571cbb69ba.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_081b120279d2478e81500f715ddd38fa.jpg,AI,0.525,AI
+test_dataset/ai/syn_0.5_12_081d38f8300d453190d9fa2982f306b0.jpg,Real,0.345,AI
+test_dataset/ai/syn_0.5_12_087d677a440c4e61b5d7b8a94cfdea47.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_087e7200f4044a4ca5dc6e4b35eabfcd.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_091d84cd05f54756ac9b36b5b6aeac16.jpg,AI,0.795,AI
+test_dataset/ai/syn_0.5_12_093b8e28284247bfb818d7ba765ad7f7.jpg,AI,0.83,AI
+test_dataset/ai/syn_0.5_12_093e6cf221644c018745bb56dc0b4d84.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_098ff869432241a1a9b115c1cccc2cfa.jpg,AI,0.595,AI
+test_dataset/ai/syn_0.5_12_104dc2e0b8974611a18ce84a419ce6f6.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_105ba54d9cdf4d4d94ae0889f7d1400f.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_106f486b1b9848efa13e298948de71c3.jpg,AI,0.55,AI
+test_dataset/ai/syn_0.5_12_108b86605566481c99bfb534d9313454.jpg,AI,0.8,AI
+test_dataset/ai/syn_0.5_12_108d18becd4d4525b507d28fedb2acc9.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_117b8cbbe91a4bf1a55cca2442300a20.jpg,AI,0.715,AI
+test_dataset/ai/syn_0.5_12_118b3ee69b794259a163e39a28bbc23d.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_118c5b6a793743b683d0db3d307753ad.jpg,AI,0.84,AI
+test_dataset/ai/syn_0.5_12_118f1ee61f184090b472c53a228b795e.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_121e1d2474fa4382a790450b6d1da836.jpg,AI,0.84,AI
+test_dataset/ai/syn_0.5_12_124cb99c6ec042faac6f931f41c552aa.jpg,AI,0.74,AI
+test_dataset/ai/syn_0.5_12_124ccd6d35f4484082687957e3a0d156.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_126ce925a8944ec6b05fa9d7f75e17ea.jpg,AI,0.55,AI
+test_dataset/ai/syn_0.5_12_126e17a3661e44efaf37fd6504a605a8.jpg,AI,0.825,AI
+test_dataset/ai/syn_0.5_12_128c626adaf84f1f82e0e6561fdf71b2.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_133a0da2865b4396a1b10648aa5fcbfd.jpg,Real,0.225,AI
+test_dataset/ai/syn_0.5_12_133affc655b941ac962732c96306046b.jpg,AI,0.63,AI
+test_dataset/ai/syn_0.5_12_133e1cea82fa485b8a7fad0798f239cb.jpg,AI,0.64,AI
+test_dataset/ai/syn_0.5_12_133f123b33ca45f4b79f75b34a0ac124.jpg,AI,0.7,AI
+test_dataset/ai/syn_0.5_12_134ea8abe4fa44d69ac25c8ccbe4efcb.jpg,AI,0.8,AI
+test_dataset/ai/syn_0.5_12_137d0ef3c396476e9ec7d31c30dccea2.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_137f6371fa894b5c8c86f8006705a40f.jpg,AI,0.865,AI
+test_dataset/ai/syn_0.5_12_138c8c4152894e32b322ed15f6b73ae2.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_139dbc3869e745ebb1b605030801a492.jpg,AI,0.645,AI
+test_dataset/ai/syn_0.5_12_142baf62258b4289b717998a5e51823e.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_150ad0f2d2574a329db85e6d0b27bd7c.jpg,AI,0.84,AI
+test_dataset/ai/syn_0.5_12_150f1fdb3fbe4e258ba1fcf1d22e5cd9.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_152af8a60c314b6eb623d0635fa0da27.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_152f34869aa0493a937ce8c1d56bc0c2.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_153babb7e3fc4cabb30f6fd1f442a1c3.jpg,AI,0.68,AI
+test_dataset/ai/syn_0.5_12_158f9760a0ea4a87b0cab1027adf7316.jpg,AI,0.56,AI
+test_dataset/ai/syn_0.5_12_159ced670d7545c6ad7e014b2e9e0f65.jpg,AI,0.525,AI
+test_dataset/ai/syn_0.5_12_160ef5b1e9004de5b72a3b9d510c0c11.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_160fa4ed95f74931bff130a4f10165fc.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_162dfeb2fa23427a9ee0bc21b34ed470.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_172f137652474e8b9a690081fd73d13d.jpg,AI,0.92,AI
+test_dataset/ai/syn_0.5_12_176b797a2c3e4433a608241d5709108b.jpg,AI,0.745,AI
+test_dataset/ai/syn_0.5_12_178a3afec3d14d399aeba8ef58dd7af1.jpg,AI,0.725,AI
+test_dataset/ai/syn_0.5_12_178d0d4c572c4f8c955a04ac62a4ba26.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_180cfc614f4f490081fc415105b1351e.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_184ff459f3774c839951196c2e2f87b0.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_185f21a7805049beb02e4904b5896d39.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_187f966eec8245d5a0c139162e08cd8b.jpg,AI,0.855,AI
+test_dataset/ai/syn_0.5_12_188b3aa3f36945baba79ec4c9b859c42.jpg,AI,0.66,AI
+test_dataset/ai/syn_0.5_12_189b1315f2df46f6bbfc9f7f0413fc69.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_193ad8835b2e478997e8683766edbb9d.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_193f3b547d9c4c008f5cb3e41a12f7f7.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_195e88d581f9441b88177a1486aaa871.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_198e7aa2e4d64badaa7ad8d1f310c736.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_199ab1a162af4171bf70f36c6a0cf69a.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_204bb638d12a425d94dc50ab658659e5.jpg,AI,0.665,AI
+test_dataset/ai/syn_0.5_12_206a43a9fb5c4acdbb9eb60844ca8fc9.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_206f4d77939b4dc4a3458b9e5e187c01.jpg,AI,0.725,AI
+test_dataset/ai/syn_0.5_12_206f83ae1a324217a0caa07125e1b151.jpg,AI,0.81,AI
+test_dataset/ai/syn_0.5_12_207ce72e0d72490983cdd88a1ef36cf4.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_210f5cee37f347349b1a6488183bfaa4.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_210ffd5c98064e4497052d0bd5dd1de5.jpg,AI,0.855,AI
+test_dataset/ai/syn_0.5_12_211a25ad22034aab9e23b1bd76a8dbe7.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_211e29e52a6b4a36834e99b5648d9191.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_214d7bbacd6448f284699bffaa29002a.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_219d371957ec4a03bb92e1c8de22aa41.jpg,AI,0.944999999999999,AI
+test_dataset/ai/syn_0.5_12_220ab2d0b24642b1b845aa0fae99b704.jpg,AI,0.61,AI
+test_dataset/ai/syn_0.5_12_220fe502cd5e4ed09673e2fda9aca246.jpg,AI,0.745,AI
+test_dataset/ai/syn_0.5_12_222d18ac7a664077a9e89b0847222988.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_222f78b5452b4384aa3a7e4178ada3a9.jpg,AI,0.865,AI
+test_dataset/ai/syn_0.5_12_232a9fa19aaf41599c11a98568b514e1.jpg,AI,0.8,AI
+test_dataset/ai/syn_0.5_12_232e43fbbf724f468df3d0f8974b681e.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_232fa029957a467b96375c8c8207f61f.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_235d3a47409d42eb8dc4b1007d90f7d2.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_236b4a609629466d97f785cfe986dc81.jpg,AI,0.52,AI
+test_dataset/ai/syn_0.5_12_244ea4545d4a405cbe9453ca09aa49bd.jpg,Real,0.36,AI
+test_dataset/ai/syn_0.5_12_245f57cf4a4b4c8aa89e422ffc35c8a9.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_246a617347c04fb4b4cf2b8b00635c37.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_246d0f77b0104a8b8d60092294872a7f.jpg,AI,0.635,AI
+test_dataset/ai/syn_0.5_12_246e9ba3a46e4deeb1ec7f956c0a38da.jpg,AI,0.555,AI
+test_dataset/ai/syn_0.5_12_252d669c2ad94fd0887bdfcbd9e5e5de.jpg,AI,0.69,AI
+test_dataset/ai/syn_0.5_12_257b91fc901c4a7d8450c73e30d2fa5d.jpg,AI,0.775,AI
+test_dataset/ai/syn_0.5_12_257c6501c7b44f7ba8f77142f029bdd1.jpg,Real,0.43,AI
+test_dataset/ai/syn_0.5_12_258cb814d63a42d59a41f9953dfec509.jpg,Real,0.455,AI
+test_dataset/ai/syn_0.5_12_259ab865359b4345acf07147e2af91ec.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_262ff30f5d1145b0957b50ba7bd3311e.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_263d8ea72fde41809aec200528228599.jpg,AI,0.69,AI
+test_dataset/ai/syn_0.5_12_266aeda205964e719928c9eaf4116379.jpg,Real,0.34,AI
+test_dataset/ai/syn_0.5_12_266cedf05e7a4588a70d8c8d733d2c46.jpg,AI,0.785,AI
+test_dataset/ai/syn_0.5_12_266fd86ea5f8448aab947accd278d686.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_270fe064269e4635982b9fd98eab9fab.jpg,AI,0.51,AI
+test_dataset/ai/syn_0.5_12_271b9ee5dbed4c7bb28cd09c342c9a2c.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_275f965977e645a08342e9a4490a5967.jpg,AI,0.695,AI
+test_dataset/ai/syn_0.5_12_276fce828f3643f3a44b657ab39215f9.jpg,AI,0.825,AI
+test_dataset/ai/syn_0.5_12_282fce7a4efe4b85a1ec94a4b550aa9b.jpg,AI,0.675,AI
+test_dataset/ai/syn_0.5_12_285d2e93a9854b649891355f9476cf7d.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_286b059802224be0aaaf4fd0d64a795a.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_287fc1456d1149c58e92ed6da0160a3f.jpg,AI,0.955,AI
+test_dataset/ai/syn_0.5_12_289bd01c4d4a4582bcfb7eeab459d6a4.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_294e61f87bcc463db96f7c24edec977a.jpg,AI,0.955,AI
+test_dataset/ai/syn_0.5_12_294fb5de14044191b3d1c713d282b84f.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_295cff0613e544f89a4ce40a673a8d74.jpg,Real,0.495,AI
+test_dataset/ai/syn_0.5_12_296aba51c04f432faf40e49079c26f37.jpg,AI,0.605,AI
+test_dataset/ai/syn_0.5_12_296d448d8e874ad8ad826506c0a5b952.jpg,Real,0.475,AI
+test_dataset/ai/syn_0.5_12_307eb15a729743c7be95a1bbf9936d6c.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_308a5b9c97d543b094cff59e8004038c.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_308d57f9b7ee4df19595e06a31a3e676.jpg,AI,0.775,AI
+test_dataset/ai/syn_0.5_12_311b63e4c2784ec4b61e9ff23512e5ee.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_311ec7a4017e4143bada0aa2afde5706.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_323a4a5674cf4c9ba601c796ec01d052.jpg,AI,0.57,AI
+test_dataset/ai/syn_0.5_12_323bb321684d412bbe92c8b62ffdc6a1.jpg,Real,0.415,AI
+test_dataset/ai/syn_0.5_12_325c5a438152442493b4388fde0dfd61.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_325e9e8b3d2e4cd4ab8af76687a919bb.jpg,AI,0.575,AI
+test_dataset/ai/syn_0.5_12_325f5cef061b46939e33e120399be32e.jpg,Real,0.08,AI
+test_dataset/ai/syn_0.5_12_329d65828e114092836d93be5af63e9f.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_329fe4e9816d4c62b49c8efdb99abd86.jpg,AI,0.73,AI
+test_dataset/ai/syn_0.5_12_334ae85cdbb14371a045059a179be275.jpg,AI,0.525,AI
+test_dataset/ai/syn_0.5_12_335d10a847fb4d619d207b1236537aad.jpg,AI,0.8,AI
+test_dataset/ai/syn_0.5_12_336d8efbcc384b7a9b35b532edcadf6d.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_33ec3f14590a4e9e88c7d7837c665df1.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_33f5d2556a9246ce85e0a308cd1bb69f.jpg,AI,0.915,AI
+test_dataset/ai/syn_0.5_12_344d61faf7af45218b0909f56f037f0e.jpg,AI,0.825,AI
+test_dataset/ai/syn_0.5_12_345cc3eb364a41049e47b6fb6a0b1420.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_348c60fcf85046eebd3749cec216d13a.jpg,AI,0.92,AI
+test_dataset/ai/syn_0.5_12_349c47aee3fb437dab7b32c7aed7a6c5.jpg,Real,0.41,AI
+test_dataset/ai/syn_0.5_12_34a03e4823784995b5c3cc908985fd1d.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_34ae46912daa4eb089843e51f5499970.jpg,AI,0.83,AI
+test_dataset/ai/syn_0.5_12_34d52ef081d14744a2e7c2ff2a6a1639.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_34da1c1e4bbd4925894ae7b8c22e01b7.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_34e07b3280b84713b5822806ba171914.jpg,AI,0.705,AI
+test_dataset/ai/syn_0.5_12_34f39845d7c24f1991e80c9f0419a114.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_351b6d6f757d49e9b65e4b2e4df64136.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_355f88ff136549f0bcc2d0dd41f123a7.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_357b17c950aa44ccbe55ea0549c0ac1f.jpg,AI,0.57,AI
+test_dataset/ai/syn_0.5_12_358efd68e5284628a79f5e6b2c8808b8.jpg,AI,0.505,AI
+test_dataset/ai/syn_0.5_12_359cd2aa25354460852358914095d3f8.jpg,AI,0.939999999999999,AI
+test_dataset/ai/syn_0.5_12_359fbb013846469cb55b7f65a8c2f47b.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_35b89e8dcbcc4beb880bed199f8966c7.jpg,AI,0.765,AI
+test_dataset/ai/syn_0.5_12_35bfc61c6ad74f0a83f9c95632ea5e83.jpg,AI,0.73,AI
+test_dataset/ai/syn_0.5_12_35c1a04ac3424292a8c04cb2c5a16f5a.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_35c8c8effe484a8192823ac8b8443985.jpg,AI,0.805,AI
+test_dataset/ai/syn_0.5_12_35f44694b7b44a708466a4b23e87318d.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_35f4a9e251ec40daa5266d58856ed02e.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_35f90a5448ca48e0adc4be69cad9e11a.jpg,AI,0.745,AI
+test_dataset/ai/syn_0.5_12_367eee7ff7d9452ea87485c2566a3825.jpg,AI,0.989999999999999,AI
+test_dataset/ai/syn_0.5_12_367f41d02fa24abfb1ba225911887bb5.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_368ab24f750e4c3ca9295216fad73795.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_36cc2393b224443f9c91d91d364d3419.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_36d679a0cb0b47f5b7633458b3812bcd.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_36d8ecc5b75b449ea39a6284ebe0ebdd.jpg,AI,0.81,AI
+test_dataset/ai/syn_0.5_12_36e3e831b18245789022bc24e1c843cb.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_36e9eb9a4c3942eb8d7f6b4d22af5a4f.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_36fa7f8e9b5b46a9ad06699f899db02c.jpg,Real,0.23,AI
+test_dataset/ai/syn_0.5_12_36fc31325f694e95b05e2971bfd63821.jpg,Real,0.225,AI
+test_dataset/ai/syn_0.5_12_36fc8d733b504e189d5b979abdf6926d.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_36fd60c2ffc5436f86b0c7a37aaaca52.jpg,AI,0.865,AI
+test_dataset/ai/syn_0.5_12_370faa68c37f4697b89ce2a8ed8b0ce3.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_371c5af9c66a4ec697d759d65028dd84.jpg,AI,0.914999999999999,AI
+test_dataset/ai/syn_0.5_12_375b827c6c38477b92722689b91c27d1.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_376b2ff7f7d0416fbe59703930a5329d.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_377a684db7ab41eb902b409075bca85c.jpg,AI,0.865,AI
+test_dataset/ai/syn_0.5_12_377aa72e236145559753207c0e9c4036.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_377b4747b4db4f32bb29f9e0b10dde29.jpg,AI,0.52,AI
+test_dataset/ai/syn_0.5_12_37ab983e1d8e4bc19b7d11725a59c38d.jpg,AI,0.955,AI
+test_dataset/ai/syn_0.5_12_37b996bf41054b46954f0136ebad9b29.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_37c2d2495cdd45d6ae2dcb9ba61045ef.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_37d1a6a5616945e29de0e0cbaef1451a.jpg,AI,0.76,AI
+test_dataset/ai/syn_0.5_12_37d4e85dc03e4935a4337ac90d5d840d.jpg,AI,0.5,AI
+test_dataset/ai/syn_0.5_12_37f248bba52c48ba8ff4a77ee6525f0c.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_382b23cd70b74d768ba8e90098d1f697.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_382cc46445f94813810ec984f64fc23f.jpg,AI,0.675,AI
+test_dataset/ai/syn_0.5_12_383e3b5c4f984b8083640446a18f7595.jpg,AI,0.765,AI
+test_dataset/ai/syn_0.5_12_384f1f7358fa4dd2bc9cf367c1cc51ee.jpg,AI,0.92,AI
+test_dataset/ai/syn_0.5_12_385c493cb6e2428885ab71a874d5e884.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_38a583bb326640a9ad44e4129aa91f9d.jpg,AI,0.715,AI
+test_dataset/ai/syn_0.5_12_38a5f45fb0694c87a5e1ab0700124cc1.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_38bcfc58dcb4411081486043da459a92.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_38c9e52844ab4f8b97cbe92aaeeeb456.jpg,AI,0.655,AI
+test_dataset/ai/syn_0.5_12_38d58d215b6b42f79d9389b913f79dd9.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_38e50c30fe5e430d8fb44723b7a2f69d.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_38e520f6f3b44b91b40575ed41268dc8.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_393f17a40ee14ed49c35930827ba236f.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_398a509cf8124bb8907b5eabc2f5d6b8.jpg,AI,0.79,AI
+test_dataset/ai/syn_0.5_12_399a5eeff7b44e4eb7e3d066b330c77c.jpg,AI,0.71,AI
+test_dataset/ai/syn_0.5_12_399ab5efdc124580b4d41a86d613266b.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_399f54b423e841a2947d79b8225d59d0.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_39a030cce27246a2a0b47cfa9d85e994.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_39a5023aa1c240c9af1f0c90abdeb8ba.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_39b9e9ac15314bfa80144e78cfea9067.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_39bcc85214854247addd123d3df507b8.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_39bd844f1ce642cda605b523ec0e368e.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_39de50c0a1db453e807e4a50495647e8.jpg,AI,0.79,AI
+test_dataset/ai/syn_0.5_12_39e0f1fbd1d74645be88d6c9450feb56.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_39e9ddf7823947c7a93d34635f6e43fe.jpg,AI,0.79,AI
+test_dataset/ai/syn_0.5_12_39ec257760404ce7836040db29b6218e.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_39eff3e495774fffa8020de4d07aa8ff.jpg,AI,0.845,AI
+test_dataset/ai/syn_0.5_12_408e71bf3c3a46f8ad56cbdd600d1372.jpg,AI,0.73,AI
+test_dataset/ai/syn_0.5_12_408eb0895de84d32a3b54dc4916cf078.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_409ee8a504674baeb43acc53337750e4.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_40a18215887943df88d9d3284a2c0484.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_40a1c989e1074dad90a76b8f2d6477a3.jpg,Real,0.445,AI
+test_dataset/ai/syn_0.5_12_40a2de8aee1047df970b230425d117f9.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_40ac5a4e64ba49caa4ed45fd467eb0fd.jpg,AI,0.92,AI
+test_dataset/ai/syn_0.5_12_40afa27536ed47d885fedc7bae1baa72.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_40c5031108c643d7ae0b6f4e315dcc6c.jpg,AI,0.78,AI
+test_dataset/ai/syn_0.5_12_40c938c73e4f4991a8ff0e96529f7f8c.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_40d9d315fcdc422ba51d6db6274f418b.jpg,AI,0.735,AI
+test_dataset/ai/syn_0.5_12_40f23648c66241399021fa2990526c9a.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_40f2d17d92374b02b9e7e330c7f5d247.jpg,Real,0.195,AI
+test_dataset/ai/syn_0.5_12_410fad50269b4574a084db163fe255da.jpg,AI,0.859999999999999,AI
+test_dataset/ai/syn_0.5_12_411b901dcc374f1ba4bc2a5df3858ffd.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_41a123a6eb554f94a78d971a3dce8e11.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_41abe97532884705a057e11e4bbd364b.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_41ac34c494a243228a29f8c7e1e37b3c.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_41af562c61634f6fa441987af08600eb.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_41b4aecf384e4a168fe2ffb65dc413e5.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_41f1e386dbb143c9a662645c487b050a.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_41f4546e362f41cbacfb26d9e65cd495.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_41f8111bba254fd5abcad0a928eed8b6.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_421c0b41a83c4128ad04af8718b68fc3.jpg,AI,0.595,AI
+test_dataset/ai/syn_0.5_12_422e285a405642dbb15965d738c12a42.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_422e4a5bf74647a4b729eb56ab15f699.jpg,AI,0.57,AI
+test_dataset/ai/syn_0.5_12_423c55d9ec4d4cb4965a2f11a4fa951a.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_427ee25288df4d18b3f4dddf0f8c917a.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_428cd69809dc43a9b4785c5c2323258a.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_428f12559cd44825b4cf739a76940a89.jpg,AI,0.84,AI
+test_dataset/ai/syn_0.5_12_428f62154bdf478eb2e71f1e90df94ed.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_42a1777105c947e89d08c5b9e61feff1.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_42a446e9f8ec48edbf657ed7faee4d73.jpg,Real,0.49,AI
+test_dataset/ai/syn_0.5_12_42c336065b984343910029b273df0674.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_42d2ccea56c148aeb655f96e09b93278.jpg,AI,0.81,AI
+test_dataset/ai/syn_0.5_12_42ebed1a9e14412b9d56b7bfc4127203.jpg,Real,0.49,AI
+test_dataset/ai/syn_0.5_12_42ec390443ba4c00937f60d9e96d5050.jpg,AI,0.859999999999999,AI
+test_dataset/ai/syn_0.5_12_42f011122def4074a6e288f17fd4a758.jpg,AI,0.505,AI
+test_dataset/ai/syn_0.5_12_430c091af9924b349d6f8c7713f780e9.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_433f0870b4ba47589c298d518d939b9b.jpg,Real,0.425,AI
+test_dataset/ai/syn_0.5_12_433f36e3472b495080c88ba299f5e2f8.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_435a6937df154fe4b01804bcaf4df041.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_437c2d2e307e4b678305afa9946dc577.jpg,AI,0.835,AI
+test_dataset/ai/syn_0.5_12_43a27e057e15422f986c39dd2fe0db10.jpg,AI,0.7,AI
+test_dataset/ai/syn_0.5_12_43a371d9678246ad9a3e354eff6d4f4f.jpg,Real,0.2,AI
+test_dataset/ai/syn_0.5_12_43b115f6e0ad4a3fbc7b72fcfa969c01.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_43c08da839b24c4094f3311e3e790a5c.jpg,AI,0.645,AI
+test_dataset/ai/syn_0.5_12_43c2fe43c23c487e87b6e4efc94661a9.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_43eb71d93efb44d9a878ee65d847b4bd.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_43ebdb2970c045f99bf94483545aff98.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_43f26c3b498a4ab8a6803f1543911e3d.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_43f3fbde07954531abcf46854f77299e.jpg,AI,0.795,AI
+test_dataset/ai/syn_0.5_12_43fbb4ebea904950899ab606794bea3e.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_440cccb03cde4653ac628c2147c22c4e.jpg,AI,0.989999999999999,AI
+test_dataset/ai/syn_0.5_12_441c71564509425c97b7809d18620b62.jpg,AI,0.68,AI
+test_dataset/ai/syn_0.5_12_441cf069c6e5409c9b90e25a17473403.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_442a1ba99a8441a8b704ad71f814d459.jpg,Real,0.075,AI
+test_dataset/ai/syn_0.5_12_443a2d54d0a243748f16d13f4417f9e7.jpg,AI,0.645,AI
+test_dataset/ai/syn_0.5_12_448acae018764fe88d20b294a33701e5.jpg,AI,0.615,AI
+test_dataset/ai/syn_0.5_12_449c4c758ff341a8b1503b9d0929fba1.jpg,AI,0.825,AI
+test_dataset/ai/syn_0.5_12_44d53a85502b410fbbd5632539953960.jpg,AI,0.705,AI
+test_dataset/ai/syn_0.5_12_44d5c13b4ffa4628a3bdc645047797e2.jpg,Real,0.425,AI
+test_dataset/ai/syn_0.5_12_44d7da8fdf184f1e8fb1e725933c08cf.jpg,AI,0.735,AI
+test_dataset/ai/syn_0.5_12_44e6fe72bc9b43238c3d437f463088c6.jpg,AI,0.735,AI
+test_dataset/ai/syn_0.5_12_44e829521be04baa8d46ac0e5c4e84ec.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_451a25ede2a8492fbc9fa52fe3053ac3.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_455b288a44dd40c6abcaea5827c4be43.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_458c1380320f4139a88ad7f269f3378b.jpg,AI,0.66,AI
+test_dataset/ai/syn_0.5_12_45a01eff6e494a078335a434dd1aa8ae.jpg,AI,0.55,AI
+test_dataset/ai/syn_0.5_12_45a550d939474c1986690761dc779a50.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_45abad4d27744f149f03976a5ce722ec.jpg,AI,0.81,AI
+test_dataset/ai/syn_0.5_12_45adad0627aa4579a182ebe2565df24a.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_45e47d82914247b8a87135fd6c0dc6b9.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_45e75e027fa64058b6aced98996ca177.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_45e8e0bea2a14dc9b65fcee73cff9fb9.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_45f8e7aeb34144678a247961d15608c6.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_45f9fba80fc3452caa9768a315af37dd.jpg,AI,0.924999999999999,AI
+test_dataset/ai/syn_0.5_12_464b72ed9cd64c4ca441b8adc866d9c7.jpg,AI,0.915,AI
+test_dataset/ai/syn_0.5_12_465e9813a89546d79ac7072a5fb87b42.jpg,Real,0.435,AI
+test_dataset/ai/syn_0.5_12_465f1e0f18a440cbb5a2c2cdab533803.jpg,AI,0.934999999999999,AI
+test_dataset/ai/syn_0.5_12_466fb53730214f9c8fa52906b6994a52.jpg,AI,0.64,AI
+test_dataset/ai/syn_0.5_12_46a2e487a85448e592684caccbfe68ed.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_46a82b3722cc4fff9d486758013868fd.jpg,AI,0.83,AI
+test_dataset/ai/syn_0.5_12_46b3f7547e924b5a8cfd0c4e2403e34b.jpg,AI,0.964999999999999,AI
+test_dataset/ai/syn_0.5_12_46bd15a22efb45e28b1564817ff99edf.jpg,Real,0.34,AI
+test_dataset/ai/syn_0.5_12_46ea9d32d7f842ae93ac2d021ef27a0e.jpg,Real,0.33,AI
+test_dataset/ai/syn_0.5_12_46eb0f90d37b4de18f123d8129bfb642.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_46f314d400cd44e9ab2cb82150aa2db1.jpg,AI,0.535,AI
+test_dataset/ai/syn_0.5_12_46f53552948846649e9b8a30df57a16a.jpg,AI,0.7,AI
+test_dataset/ai/syn_0.5_12_46f64ff8311c4d10b8237a1ed4b4bdfe.jpg,AI,0.52,AI
+test_dataset/ai/syn_0.5_12_470be1dc267e4d89ab67ba5350964e06.jpg,AI,0.66,AI
+test_dataset/ai/syn_0.5_12_470fec03102845cda404d576e2c18f69.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_471b6f0a13254821a82e99c497bee905.jpg,AI,0.835,AI
+test_dataset/ai/syn_0.5_12_471c1734cbe942ebb6a05775442d0196.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_471e29e7a9d14deaa5b706842e1073af.jpg,Real,0.105,AI
+test_dataset/ai/syn_0.5_12_477fd5f69b324aa8b0321c24fbca3677.jpg,AI,0.655,AI
+test_dataset/ai/syn_0.5_12_478e3b57ab6a4d4289432c3f60815194.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_478f4759cab849988216ca46fc330c5b.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_479cab84c902408ba01fd60650427e38.jpg,AI,0.675,AI
+test_dataset/ai/syn_0.5_12_47c1b888126f41fa9597615f3531ec62.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_47c87423e43341a484f6380188fa9ba5.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_47d0bf25114f4951a56369645e06980a.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_47d0d605548041d197d0bea85d03a902.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_47d3b6e8b58c40eb9b7e7bc3e834cbe3.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_47ed62af535a4e498fc72120f8adcbab.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_47f182d33e064a38a50791885bee47b9.jpg,AI,0.8,AI
+test_dataset/ai/syn_0.5_12_47f60dcd9a1f48b98691148594a5b83c.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_47fab4a82a324bcf8b885b2c6a193744.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_480c5de24d9b44caaf22cf8bd7a8ce4c.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_482b05579d7348dea8380f62acab69de.jpg,AI,0.675,AI
+test_dataset/ai/syn_0.5_12_483b23ed729341cc82daf58bd2067d75.jpg,Real,0.185,AI
+test_dataset/ai/syn_0.5_12_483d7d4a4b944a588e372347e4dadaf3.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_484bea235727418cbac788cff5ee447f.jpg,AI,0.745,AI
+test_dataset/ai/syn_0.5_12_484c2ed1da234654bfab0a3e2685917b.jpg,AI,0.755,AI
+test_dataset/ai/syn_0.5_12_48a0ced8e53b455a915bedb3a965d352.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_48c57e3e3d424345aa2af6ff0d8f98ed.jpg,AI,0.79,AI
+test_dataset/ai/syn_0.5_12_48ca16bbf01b4a2593aa7e550415ffc2.jpg,AI,0.655,AI
+test_dataset/ai/syn_0.5_12_48cc5463d6f748849913d8c357b7b966.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_48cc632208544830b517d5e06f566368.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_48cf287b520e409cabf85e62887fa247.jpg,AI,0.665,AI
+test_dataset/ai/syn_0.5_12_48dbcfc7bf1348cb9aacb05612862b7d.jpg,AI,0.63,AI
+test_dataset/ai/syn_0.5_12_48dca366fa2f4484bc9c30e41a1f44ba.jpg,AI,0.665,AI
+test_dataset/ai/syn_0.5_12_48e685dd18e245b8a310f6fc8bc340d0.jpg,AI,0.785,AI
+test_dataset/ai/syn_0.5_12_48e8b84930cc4203b79633b21d96391e.jpg,AI,0.64,AI
+test_dataset/ai/syn_0.5_12_48efe6c90ce3467686e70d15d82eee18.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_490d277dcc62487cb69796163eefc5f1.jpg,AI,0.635,AI
+test_dataset/ai/syn_0.5_12_492ab18307464930a1ed26f3ae7e118c.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_492bd5e701f04965a171eda014ea3f66.jpg,Real,0.075,AI
+test_dataset/ai/syn_0.5_12_496ac083ae9646af8aeb3a82e7902394.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_497fb478d26e4bff8c3eacef6f96c719.jpg,AI,0.675,AI
+test_dataset/ai/syn_0.5_12_49b32895e78342be9b7ec7753d9cc26b.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_49bd4688311d4d0693ddc015fad83f2e.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_49bf5642ece942a2a158a293b9740624.jpg,AI,0.715,AI
+test_dataset/ai/syn_0.5_12_49d17e505c9a457fac15dfe92202bd5b.jpg,AI,0.635,AI
+test_dataset/ai/syn_0.5_12_49d52accfc9849a89bee79adcb97f771.jpg,AI,0.73,AI
+test_dataset/ai/syn_0.5_12_49f4b43e55214ed781cab26838b4ff6a.jpg,Real,0.345,AI
+test_dataset/ai/syn_0.5_12_49fc831260884d308e62fbf42750ac8f.jpg,AI,0.785,AI
+test_dataset/ai/syn_0.5_12_49febf662b344bfebc352c06c28ae1b9.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_502fd9e6ac974d00b8c5690bf2ddfb56.jpg,Real,0.46,AI
+test_dataset/ai/syn_0.5_12_503b005a93724cb3a7228e87dd9210e3.jpg,AI,0.65,AI
+test_dataset/ai/syn_0.5_12_504a0f36047e4899a01c9c947d8abc3b.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_505dd4638bb34a4890c386a6ef660daa.jpg,AI,0.62,AI
+test_dataset/ai/syn_0.5_12_505e830fabb440778705fcd33059945b.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_509e50e6a64a495383ee97bb13a3dc7c.jpg,AI,0.815,AI
+test_dataset/ai/syn_0.5_12_50a142a233fe4901920b81ccaa1ad131.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_50bd4a55aa2d4176a925af439ffcd86d.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_50c376d6378f427aa4bb7f8c7f9a20e2.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_50c533559b7341329873c4ce306e695f.jpg,AI,0.84,AI
+test_dataset/ai/syn_0.5_12_50cb501eaca2426ca00405910719f3a9.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_50ccc91ae63041e58e613964e5f6e88e.jpg,AI,0.74,AI
+test_dataset/ai/syn_0.5_12_50f591f63ec642138360b07074082dd1.jpg,AI,0.869999999999999,AI
+test_dataset/ai/syn_0.5_12_50fe5a186b694c62853834aec0068c96.jpg,AI,0.915,AI
+test_dataset/ai/syn_0.5_12_50ff0383179340378138cf5fc9ee1a49.jpg,Real,0.25,AI
+test_dataset/ai/syn_0.5_12_510ee561e10a4a8d98846244953135bb.jpg,AI,0.76,AI
+test_dataset/ai/syn_0.5_12_510f5bb51ee24098885c26220c059d23.jpg,AI,0.73,AI
+test_dataset/ai/syn_0.5_12_511ac9c0939b484fb231a93bf6cd2813.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_512a54a385b7457793d4d26441f55ffa.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_515a1a1e329d4dcaaff9506f28d34d69.jpg,Real,0.325,AI
+test_dataset/ai/syn_0.5_12_516e6abd48064d2ba387e96ece607095.jpg,AI,0.585,AI
+test_dataset/ai/syn_0.5_12_516ecbc6c37349e1b6d8972d49ba26f5.jpg,AI,0.805,AI
+test_dataset/ai/syn_0.5_12_517b86ca5a9c41b68cb591edcdf42aa5.jpg,AI,0.955000000000001,AI
+test_dataset/ai/syn_0.5_12_518a5faef8e04b41af8fabc9029d5920.jpg,AI,0.65,AI
+test_dataset/ai/syn_0.5_12_51a77988a0e042cba72eac1a5a14cbbb.jpg,AI,0.58,AI
+test_dataset/ai/syn_0.5_12_51c124eb1387417395a7e92036c095dc.jpg,Real,0.14,AI
+test_dataset/ai/syn_0.5_12_51c4ededa6b74a84b0ca5bb5234934b1.jpg,AI,0.805,AI
+test_dataset/ai/syn_0.5_12_51ccf35892024533ba986a31544dcff4.jpg,AI,0.725,AI
+test_dataset/ai/syn_0.5_12_51d6b3e6fc3d4285a5d3b33af5cb92a2.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_51dfdec5a30d4904adeb4c86586c3d92.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_51f27dd8247e40b89723a332e6a21f0a.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_51f6e3d607144ffaa86042740c17a703.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_51f758954ad447c7960b0fc46e128b86.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_52ad694b4cb14f2eb3e26dc4ec661ea1.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_52c29540e29d46cc8897bfa968c6df0f.jpg,AI,0.720000000000001,AI
+test_dataset/ai/syn_0.5_12_52c68a89f13048cdb1e409ad4abc43c3.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_52ce1a64e61b45eb9b8552f9399948ad.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_52d0f14d00664dfcb80a3ba5181b4893.jpg,AI,0.795000000000001,AI
+test_dataset/ai/syn_0.5_12_52d546fc33ff48088645f382632afea5.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_52e708793b7443449768f6a48361d084.jpg,AI,0.73,AI
+test_dataset/ai/syn_0.5_12_52ecde86f3f14d23adbaecd1b342f9a0.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_52f1bfb1e51e4a2aa6fbf82d0a3dab17.jpg,AI,0.915,AI
+test_dataset/ai/syn_0.5_12_52ff23a9ebbe4e1fb8f4f5a476b65454.jpg,Real,0.495,AI
+test_dataset/ai/syn_0.5_12_53a8a412783a4f84b063613788545b7c.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_53be4011abdb4f37a6e1c6696cd07883.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_53c453be426f40d0930ad1532b5baf55.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_53dade653c3f4c5d97e457d47b47ce96.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_53df06b0a3054aef8b80059a070a92b5.jpg,Real,0.46,AI
+test_dataset/ai/syn_0.5_12_53df7227d69640a1a42d5c5b72d6cda4.jpg,Real,0.225,AI
+test_dataset/ai/syn_0.5_12_53fbc31f20a846d399b166a5981e3324.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_53fe34f7453f4cfabeb99cf175f3c392.jpg,AI,0.77,AI
+test_dataset/ai/syn_0.5_12_53fe604588634d0d90e202cdd9b397bf.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_54a178357da8447db48922e6a1ee3e90.jpg,AI,0.775,AI
+test_dataset/ai/syn_0.5_12_54c0b43386934fc084924ae8487ca48c.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_54c83194dac34a2e8b1206ff633ecd1e.jpg,Real,0.37,AI
+test_dataset/ai/syn_0.5_12_54c929b7c4ee44c2a02921bc9e8a0957.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_54ca7ad821ef41e59510556a0b004a4d.jpg,AI,0.74,AI
+test_dataset/ai/syn_0.5_12_54d9bf4f0a384545970c07cac563a5a3.jpg,AI,0.63,AI
+test_dataset/ai/syn_0.5_12_54df24a9630e4934b8a41db292e7c503.jpg,AI,0.52,AI
+test_dataset/ai/syn_0.5_12_54df9c426b7a4fd0860026941f335b85.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_54e61f08dc344774bb801234c8e29b1d.jpg,AI,0.76,AI
+test_dataset/ai/syn_0.5_12_54ed528a99274df58078451596bbea3e.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_54f2cf1ebc624e9091104ac44491c297.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_55a295446ffa4a6492db4d506c1988f0.jpg,AI,0.62,AI
+test_dataset/ai/syn_0.5_12_55a762ddff2f468a900fa1776de6a3f3.jpg,AI,0.859999999999999,AI
+test_dataset/ai/syn_0.5_12_55a7a4889aaa4cdb8847714d109a0120.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_55a7f10161f8421580ff9d8aa45f8587.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_55c52dd0428f418ca6650f463f5e861b.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_55c87b807a93448ab9fdcd6e2a3ae04a.jpg,AI,0.61,AI
+test_dataset/ai/syn_0.5_12_55ca36fce9ae4c86bd00351802ef8afc.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_55cd2f5eeedd478a9663d4b6f138a936.jpg,AI,0.78,AI
+test_dataset/ai/syn_0.5_12_55ce7bda7ccb4837b4f9ee3cda987cef.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_56aee83117f64dee9a643fd99c5820fc.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_56b1f3d84cf841b7acaaf7a96c9f031a.jpg,AI,0.765,AI
+test_dataset/ai/syn_0.5_12_56b9e164f74b4097a585d09c577ed56e.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_56d158536751466cab40b9dd2cbcbbd9.jpg,AI,0.775,AI
+test_dataset/ai/syn_0.5_12_56d9d0b67b8c4b29b07115ddb10eec76.jpg,AI,0.79,AI
+test_dataset/ai/syn_0.5_12_57a4d38712cc4360937389def1dd1555.jpg,AI,0.675,AI
+test_dataset/ai/syn_0.5_12_57a58a9ed4a349918f09d6875ffa1e22.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_57a6d2c4eddb49948a6862475039c5a8.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_57aaa00de5034bd3b4d9cd2e64130a10.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_57b9d6705cd449c1a22cc957f9d27c43.jpg,AI,0.565,AI
+test_dataset/ai/syn_0.5_12_57d0e74f6f8a494e95e2f817bc700164.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_57d145cd4ec0495db469d18770400343.jpg,Real,0.5,AI
+test_dataset/ai/syn_0.5_12_57d5a524313047c8bf21d18ef9e5ecbd.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_57daf270b31549ada99c8f6aa38a1296.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_57db1e19c9574940b87d0415ba22dad0.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_57fd4cc74d7a4401bfac84caa0d0c016.jpg,AI,0.645,AI
+test_dataset/ai/syn_0.5_12_58a10fa67c234f369809decd748341b6.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_58a2face292048a187b48414d7d115ad.jpg,AI,0.755,AI
+test_dataset/ai/syn_0.5_12_58a911c57096454090133ca0425c62b4.jpg,AI,0.955,AI
+test_dataset/ai/syn_0.5_12_58c4079c6a4c4ea8870a32f42be8508f.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_58d309288b094b298b6fa1d1c226ae8b.jpg,AI,0.68,AI
+test_dataset/ai/syn_0.5_12_58d6b19f70bf497786782858d2e80937.jpg,AI,0.8,AI
+test_dataset/ai/syn_0.5_12_58d8dd2d32f54dda9a8d63d7f8037342.jpg,AI,0.735,AI
+test_dataset/ai/syn_0.5_12_58e8bedd221a4f9c9a1a23ccd3724b21.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_59a4b378e5544a0a93299abbcff0ef12.jpg,Real,0.475,AI
+test_dataset/ai/syn_0.5_12_59af5bfa97d249779f69ac0df340d24a.jpg,Real,0.17,AI
+test_dataset/ai/syn_0.5_12_59b36a348e294066941f6210024449f0.jpg,Real,0.455,AI
+test_dataset/ai/syn_0.5_12_59b4b546f509471298094d98ca8882a0.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_59b655520c984987840bfc63cc82ce01.jpg,AI,0.775,AI
+test_dataset/ai/syn_0.5_12_59d3bcaca57c469391b56fe211df53c3.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_59d558ec7a324272b3c0ae5ebd1da1dd.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_59d8f675604a480dacc2b9272e6415a1.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_59f113eb4313413fb1ed883a2d35329a.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_59f5d98a1de143c0921419c61efeed0a.jpg,AI,0.74,AI
+test_dataset/ai/syn_0.5_12_60a1d7b598254661b1ff7d69f66c1bf0.jpg,AI,0.78,AI
+test_dataset/ai/syn_0.5_12_60a6fd7f0cef47c9a1e64a9a7957dcc2.jpg,AI,0.8,AI
+test_dataset/ai/syn_0.5_12_60aaf823d6c54ef8b2729bfc51071d3f.jpg,AI,0.69,AI
+test_dataset/ai/syn_0.5_12_60af296e99d84c5c81722e993c6e6074.jpg,AI,0.809999999999999,AI
+test_dataset/ai/syn_0.5_12_60b64d23fb964bb3b3098287faf50c9a.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_60c533473b7340a39e9f76b66c7f9f12.jpg,AI,0.695,AI
+test_dataset/ai/syn_0.5_12_60cc57c43c6741c697fb512364513080.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_60d2d807aac447b091b218698fb78107.jpg,AI,0.785,AI
+test_dataset/ai/syn_0.5_12_60d4cfaaaab741c6bd907202e5d5cccd.jpg,AI,0.635,AI
+test_dataset/ai/syn_0.5_12_60d92fbf270c40d0b8d4871979dfe42a.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_60ef1b8780f84044b13af9224f935e05.jpg,AI,0.76,AI
+test_dataset/ai/syn_0.5_12_60f0e4fda9f345eda3daff3e6e8dc2a0.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_60f1b57d094c45a08109c290d93cf329.jpg,AI,0.615,AI
+test_dataset/ai/syn_0.5_12_60f3c07ac7a6422aad819909255329bd.jpg,AI,0.644999999999999,AI
+test_dataset/ai/syn_0.5_12_60f5e0b89a2e4bc9be7b6320bb6808b4.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_61b3493f0ccf4cdfb4f763cf6eb4af74.jpg,AI,0.83,AI
+test_dataset/ai/syn_0.5_12_61c8463a49b64f398c0b94e138ed5480.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_61d3cf75b78644a3a541204d6e48e8e0.jpg,AI,0.515,AI
+test_dataset/ai/syn_0.5_12_61d6c040addc41beb5fb1137976e7d3f.jpg,Real,0.385,AI
+test_dataset/ai/syn_0.5_12_61d9d5c0954a4e35b46f11da7ccd877f.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_61eb27cb18f848cbaeb202bb8726dc87.jpg,AI,0.835,AI
+test_dataset/ai/syn_0.5_12_61f69fd262734314bd79b6fe9bfda55e.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_61f898ffd5844e31b8f52c389f2d4db6.jpg,Real,0.48,AI
+test_dataset/ai/syn_0.5_12_61fb37a74f084cc6b0183ed37f11962f.jpg,AI,0.79,AI
+test_dataset/ai/syn_0.5_12_61fc63da7dea47a8886e8da452b6154c.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_62ae8e56d4524967b482f623b9aa7897.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_62b0507d39f04341a009b9d7cb88ee62.jpg,Real,0.34,AI
+test_dataset/ai/syn_0.5_12_62b64bd444384ae48d1d86fb8a204b17.jpg,AI,0.955,AI
+test_dataset/ai/syn_0.5_12_62baf27e632743209302180643d411dd.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_62c6a02d8abe45c687373ff2a1e3c0e5.jpg,AI,0.555,AI
+test_dataset/ai/syn_0.5_12_62df8f1f5bee4c38b3879a95fb30838a.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_62eb0dadf4884fb2b53c704b28153f51.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_62f39c47942c4b45b704ea87a1fdf207.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_62fe5c92d2434b6bb38a061995c121f3.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_63e587fcf59442aeb682d883ef3e1aec.jpg,AI,0.7,AI
+test_dataset/ai/syn_0.5_12_63eb6c9f2a5e4fabbc7155c63b4a1cde.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_63fe9439808f430f823630b0c2040b84.jpg,AI,0.845,AI
+test_dataset/ai/syn_0.5_12_63ffc19447ad4f699eaf9d6d0c70e611.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_64a0f6227204485490fc248511c4c0fe.jpg,AI,0.845,AI
+test_dataset/ai/syn_0.5_12_64d1b43b64a049bf88c4add9c25679b3.jpg,AI,0.76,AI
+test_dataset/ai/syn_0.5_12_64dce547045945058e7acb198762910d.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_64e7f183a1444279865c8367b27dd859.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_64ed3419e26c47f58b1362eeac8c5b7a.jpg,AI,0.745,AI
+test_dataset/ai/syn_0.5_12_64ef30e774d44fd5aa3448ae6118d3e0.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_65abdfa63dfe4032a4e512fe3d7b8be6.jpg,AI,0.61,AI
+test_dataset/ai/syn_0.5_12_65b94fb312194627a5f7b9d6749a8953.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_65bcd342273147759ee3fc9757832255.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_65c629e962154179a116f71832ab89cc.jpg,AI,0.605,AI
+test_dataset/ai/syn_0.5_12_65cc7c30a16e46b991d2a94987575688.jpg,AI,0.645,AI
+test_dataset/ai/syn_0.5_12_66af1fd003b045158f5ef28ecfb3dd84.jpg,AI,0.835,AI
+test_dataset/ai/syn_0.5_12_66b13417ff0b41fcbccd4cbeff0249c4.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_66b55b71f1dd40b08fe13277590cb7ff.jpg,AI,0.764999999999999,AI
+test_dataset/ai/syn_0.5_12_66b5605700c6446ab0e4676fca7eaa1f.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_66ba3832d7824fecaaab0af91a704cc4.jpg,AI,0.62,AI
+test_dataset/ai/syn_0.5_12_66d0b886e69d4e818443854035c1317b.jpg,AI,0.84,AI
+test_dataset/ai/syn_0.5_12_66d1ca6859cb41f89e6e1fad556527f0.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_66d26bedec334c7ab2f122e3f49181a3.jpg,Real,0.23,AI
+test_dataset/ai/syn_0.5_12_66d8033ccd464511b5db75eef90e66c3.jpg,AI,0.74,AI
+test_dataset/ai/syn_0.5_12_66d8edf0ddc44757983659127cd08751.jpg,AI,0.815,AI
+test_dataset/ai/syn_0.5_12_66fb09835d10491d845ecfdd2d86d180.jpg,AI,0.76,AI
+test_dataset/ai/syn_0.5_12_67bbcdfd3877453a80d2a129c08d9656.jpg,AI,0.865,AI
+test_dataset/ai/syn_0.5_12_67d68995f820472b9bbbf09ab9cda226.jpg,Real,0.34,AI
+test_dataset/ai/syn_0.5_12_67d8857379be44c59a1eb32f835e72d1.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_67f3222a1fab495b83b086eb97840fc7.jpg,AI,0.915,AI
+test_dataset/ai/syn_0.5_12_67fa7d3505e54ef8b7d9de68875fa2e1.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_68a32f9ac33c4211957c661b7ffa0838.jpg,AI,0.735,AI
+test_dataset/ai/syn_0.5_12_68a9b741c90649ec8a4a984dc5b4a3c8.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_68bb7caeed6540a89140ac7ece71aabc.jpg,AI,0.689999999999999,AI
+test_dataset/ai/syn_0.5_12_68ceb4368f9849d3af511e011f20700f.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_68e7a1ff6b0b4b6088dd885acd87fadc.jpg,Real,0.46,AI
+test_dataset/ai/syn_0.5_12_68ec5809f1e34e638f356460b46e761f.jpg,AI,0.84,AI
+test_dataset/ai/syn_0.5_12_68fb43b8b8d9413584229d5b7f7b97d3.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_69d08f64f34a4ee7be7350e99ed675fe.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_69d09ef0db5340a8a8591256e7b9d89e.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_69d49a86e25245c6a75313fa6e6ae512.jpg,AI,0.864999999999999,AI
+test_dataset/ai/syn_0.5_12_69db18fcc0e24ac293ace0bb3dc768d6.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_69dc86356e7b4822acf4cbbae1732efc.jpg,AI,0.965000000000001,AI
+test_dataset/ai/syn_0.5_12_69f60cc43b584bc8ae18a6a4023086d5.jpg,AI,0.849999999999999,AI
+test_dataset/ai/syn_0.5_12_70a62790bcfd498692799620e894c4c0.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_70a8888d84c5491ab089519b83cea8f3.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_70aad8eb273d4769889356806f9ebe56.jpg,AI,0.54,AI
+test_dataset/ai/syn_0.5_12_70ae80c9555e4e759fd645e0b50273fa.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_70c01992dd5241269d02e28391aeef30.jpg,AI,0.645,AI
+test_dataset/ai/syn_0.5_12_70c3970e04d64a449022e3cc4afbd0b1.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_70ca5d87eee44ccaa482864360e45566.jpg,AI,0.51,AI
+test_dataset/ai/syn_0.5_12_70cceac7aff54a3da0b102d1e90c5540.jpg,AI,0.960000000000001,AI
+test_dataset/ai/syn_0.5_12_70cd0ec43a0d45a19d5aaddb9c4fac08.jpg,AI,0.7,AI
+test_dataset/ai/syn_0.5_12_70d7907999ae46199d3d69d22c97146b.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_70f4e42c629744019b60aa6b6b04f419.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_70f5b1e89f714a69a628e255ce4de3fd.jpg,Real,0.455,AI
+test_dataset/ai/syn_0.5_12_71b2dab584bf49c5a71740703a2c23e5.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_71e390293e1c42888634845fb0454b69.jpg,AI,0.68,AI
+test_dataset/ai/syn_0.5_12_71eb0cd898c64519b7e87e921e5a6474.jpg,AI,0.765,AI
+test_dataset/ai/syn_0.5_12_71f43a5d53d349e4a9b51780c8af07ac.jpg,Real,0.39,AI
+test_dataset/ai/syn_0.5_12_71f45c8d2ffe4158af141ad76fcae265.jpg,AI,0.824999999999999,AI
+test_dataset/ai/syn_0.5_12_71f9e8f97255493abee404989ae0d856.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_72a07079ae574ece8fdde43b45323f07.jpg,AI,0.855,AI
+test_dataset/ai/syn_0.5_12_72a6842143e0441282242441570621cc.jpg,AI,0.865,AI
+test_dataset/ai/syn_0.5_12_72ab2b215ea54a55809a549ee5c6f039.jpg,AI,0.595,AI
+test_dataset/ai/syn_0.5_12_72beccda029f4344a4d885506911fdc5.jpg,AI,0.745,AI
+test_dataset/ai/syn_0.5_12_72c1d974aaca493ca84a7a803f878698.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_72ce2b45a643436bbf9071e33b038248.jpg,AI,0.919999999999999,AI
+test_dataset/ai/syn_0.5_12_72d1ce8e03a84475a77fb81afad59ea5.jpg,AI,0.735,AI
+test_dataset/ai/syn_0.5_12_72d43ef6330a4d469fe527b3f6af91bf.jpg,AI,0.67,AI
+test_dataset/ai/syn_0.5_12_72d5cd49640f4061844c53305bba5c9c.jpg,AI,0.79,AI
+test_dataset/ai/syn_0.5_12_72eed8ae8ce94027bc09ec5d13054fb4.jpg,Real,0.365,AI
+test_dataset/ai/syn_0.5_12_73b75d0b1e11484e9c6580f028814005.jpg,AI,0.57,AI
+test_dataset/ai/syn_0.5_12_73bc4aff64394a4caa19704a4140c7cb.jpg,AI,0.855,AI
+test_dataset/ai/syn_0.5_12_73bcaee39f3d4284aaec2c3448187ebd.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_73cebc3972ba48719f766f6edfa143a2.jpg,AI,0.555,AI
+test_dataset/ai/syn_0.5_12_73dfb6dc8554428eab52aba54165dcbb.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_73f693fb1dfe451f8f2ce4d794c6da83.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_73fbaa12c9a141a8af85a7e81a5bef11.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_74a3900d263645198727c0df5274e617.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_74d1f9ea27d24100ae25fd8481412984.jpg,AI,0.805,AI
+test_dataset/ai/syn_0.5_12_74d2ad47aa6b4220a9f23a811e37cccb.jpg,AI,0.79,AI
+test_dataset/ai/syn_0.5_12_74d4029aedcd463d9701234cde4a9cb0.jpg,AI,0.98,AI
+test_dataset/ai/syn_0.5_12_74dbb327f872445dab186d3d2e984a3f.jpg,AI,0.57,AI
+test_dataset/ai/syn_0.5_12_74dce2e98df044f191569ed8d165a513.jpg,AI,0.805,AI
+test_dataset/ai/syn_0.5_12_75af714e434e4779a74d60a5737c702c.jpg,AI,0.725,AI
+test_dataset/ai/syn_0.5_12_75b29ad304e94c1484afaa2bb29f4ea6.jpg,AI,0.805,AI
+test_dataset/ai/syn_0.5_12_75b6f880f768492aa16ecfc671678985.jpg,AI,0.545,AI
+test_dataset/ai/syn_0.5_12_75b74cbd4efd4fad9c689958584e62fb.jpg,Real,0.475,AI
+test_dataset/ai/syn_0.5_12_75beddbc45e74f21ba010ee8b2c15221.jpg,AI,0.71,AI
+test_dataset/ai/syn_0.5_12_75cff8040f264e5cb06786a6aed69896.jpg,AI,0.675,AI
+test_dataset/ai/syn_0.5_12_75d48ad3cf514fb1b652681549b3567a.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_75d59dc69b29420989aa464f8ba3cac6.jpg,Real,0.31,AI
+test_dataset/ai/syn_0.5_12_75d87f54a96b48459131be6a025676e2.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_75dd10b6826f48eca22f14cf229148de.jpg,AI,0.78,AI
+test_dataset/ai/syn_0.5_12_75f9e71482924cf4b01053c1be80a0f6.jpg,AI,0.67,AI
+test_dataset/ai/syn_0.5_12_75fa11067334424cb36bbad70047b5c9.jpg,AI,0.924999999999999,AI
+test_dataset/ai/syn_0.5_12_76a45cde26d34d11927a0d6a6884483c.jpg,AI,0.905,AI
+test_dataset/ai/syn_0.5_12_76c58b30e58a4023b7f0120f9d0b056b.jpg,AI,0.78,AI
+test_dataset/ai/syn_0.5_12_76c6adf3bff341ff82c95463330d0bfa.jpg,AI,0.955,AI
+test_dataset/ai/syn_0.5_12_76ccaad22a1d44bc8a7691f3ea22ffc7.jpg,AI,0.785,AI
+test_dataset/ai/syn_0.5_12_76d0c811553f471089f89816f505e627.jpg,AI,0.825,AI
+test_dataset/ai/syn_0.5_12_76db1c74a4674989ac08f2759a968009.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_77a6c1b865784a88b34e965bcd6c11f2.jpg,AI,0.854999999999999,AI
+test_dataset/ai/syn_0.5_12_77a992ce4fc6466698a0f0c29ce94aba.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_77b5767294584645bf369d8b4ab57b14.jpg,AI,0.74,AI
+test_dataset/ai/syn_0.5_12_77bb83dc1b23489b8947bcfbfc0c6504.jpg,AI,0.53,AI
+test_dataset/ai/syn_0.5_12_77f08a50f95a4918a23cdb3f44f667e7.jpg,AI,0.785,AI
+test_dataset/ai/syn_0.5_12_77fbcb5d01b2455da460f6cd706c9ba9.jpg,AI,0.909999999999999,AI
+test_dataset/ai/syn_0.5_12_78a7b4eb6ce54d0194b10f4e72f77450.jpg,AI,0.83,AI
+test_dataset/ai/syn_0.5_12_78b8b8b3226341a9aa30c964bc5aeda3.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_78d11c2d6b2b4ba293d134e0a6e25189.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_78e2a36be4264abbac8129690125b23b.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_78e46ae2c341488792a50508c166dc22.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_78e94ad9c7ca4e1098cf7fc9c88c3d2c.jpg,AI,0.915,AI
+test_dataset/ai/syn_0.5_12_79c6f591a1d341a89dc487456eaacbe2.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_79c842ee0833451fbfbdc46bf4641a3b.jpg,AI,0.59,AI
+test_dataset/ai/syn_0.5_12_79c96cef785f45a386602c4784015b0b.jpg,Real,0.48,AI
+test_dataset/ai/syn_0.5_12_79cd27cf4cd54ffea3214ebb4051d5b4.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_79d1a7aab7ab4e0a82481960cd022fa7.jpg,AI,0.83,AI
+test_dataset/ai/syn_0.5_12_79db00acccce4b47a1180e314c10e280.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_79e8498c362a4476994fb1113d6a7925.jpg,AI,0.645,AI
+test_dataset/ai/syn_0.5_12_79e97288b2274e7ca84d950f134a9c49.jpg,AI,0.84,AI
+test_dataset/ai/syn_0.5_12_79ec269105ce40d6991f67b52a7e60f6.jpg,AI,0.73,AI
+test_dataset/ai/syn_0.5_12_80c5470cb6124d51984e8b42474a3e55.jpg,AI,0.71,AI
+test_dataset/ai/syn_0.5_12_80d69b6d3ddb4c7db6e57e58c2ad33c0.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_80d7c86ee1d54411b4be854fbf23bf9f.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_80db49196f9d4a71b2d17f4cdc43c874.jpg,AI,0.515,AI
+test_dataset/ai/syn_0.5_12_80e2ec4ba78f408f95176ed723a43dfc.jpg,AI,0.76,AI
+test_dataset/ai/syn_0.5_12_81a0d7d3484c451ebeda9ad8f383c29d.jpg,AI,0.675,AI
+test_dataset/ai/syn_0.5_12_81a19763c35540b38cbe714327fda3ec.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_81ab0f910e184b58b3e966fae5ef8cd1.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_81cab1ff70d2413e86229d3291e2ac47.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_81cd55d8e9d44a4aba320ecb14300436.jpg,AI,0.76,AI
+test_dataset/ai/syn_0.5_12_81cd98a44f694aee96d95c8148771d9a.jpg,AI,0.655,AI
+test_dataset/ai/syn_0.5_12_81d00bb4826f490886b16f42fd4325bf.jpg,AI,0.665,AI
+test_dataset/ai/syn_0.5_12_81d2ad573fd14783a26654ad9b2fe105.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_81f2d01a3a5b466db57c494c3b01c371.jpg,AI,0.815,AI
+test_dataset/ai/syn_0.5_12_81ffcc79f6354e3bae81b17870ad64ca.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_82aeaf57bc6647f8bc8adda03ef3b4a1.jpg,AI,0.795,AI
+test_dataset/ai/syn_0.5_12_82b31a9128d043c58eb7b884b26c1a9e.jpg,AI,0.83,AI
+test_dataset/ai/syn_0.5_12_82b508a499214f0f8a2bc6364cef86b2.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_82d853bfef174252851f7e1e4d3a8045.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_82df8f9a6756407dbfa3ef458edf684a.jpg,AI,0.92,AI
+test_dataset/ai/syn_0.5_12_82e9befe9f5241d29f7ea09a42ec55f9.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_82ef22958a224f0a88695e57978073e3.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_82f082cba92746e0bcf68e664ffe23fb.jpg,AI,0.7,AI
+test_dataset/ai/syn_0.5_12_83bbfb00e5a94a3498c3afad76f2c0bd.jpg,AI,0.944999999999999,AI
+test_dataset/ai/syn_0.5_12_83bd90fe9c2c48d8a3aa9eb83a53fff2.jpg,AI,0.695,AI
+test_dataset/ai/syn_0.5_12_83c65b6a68c44914b766f152dfb4c085.jpg,AI,0.995,AI
+test_dataset/ai/syn_0.5_12_83cdd0555736428788098e1d072676dd.jpg,AI,0.735,AI
+test_dataset/ai/syn_0.5_12_83cedb36bd17412eaaf052ccc26e3b31.jpg,AI,0.72,AI
+test_dataset/ai/syn_0.5_12_83e0685621244fb386115377d7f41b53.jpg,AI,0.825,AI
+test_dataset/ai/syn_0.5_12_83e83112e6cf47d38d095574f6d04e3d.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_83eaa99ce856471f9d457236f60909f8.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_83ec6f62b13f40fe85648a079318bd23.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_83f7efaf1cbb40d1ae30048287ef101d.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_84abf0cc622f47c89e1937d5d03987d0.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_84b0c3f3f6bb4197bc91f0931c45ea58.jpg,Real,0.295,AI
+test_dataset/ai/syn_0.5_12_84b2ffc52dfe4741bdcdd7f33cd31b2b.jpg,AI,0.6,AI
+test_dataset/ai/syn_0.5_12_84b87558846843cfa3e9cf2d91d221cd.jpg,AI,0.794999999999999,AI
+test_dataset/ai/syn_0.5_12_84d64b35a39043439420aad318b99dca.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_85d17f8102f74d6e89f8ca97b8d01487.jpg,AI,0.67,AI
+test_dataset/ai/syn_0.5_12_85dcc79302504b5bb4fe276cae60f996.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_85e225cee82949a681c425a147d5f1e8.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_85e472aaeb414eeda51da7ba72a4afae.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_85e65852a8af44448d1653694032357b.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_86a0a40201204484aed17badb924a2a5.jpg,AI,0.785,AI
+test_dataset/ai/syn_0.5_12_86a2bedaef9649078629a02b99a8fdec.jpg,AI,0.845,AI
+test_dataset/ai/syn_0.5_12_86a6227afd7249968463ef9c5a70c18a.jpg,AI,0.77,AI
+test_dataset/ai/syn_0.5_12_86b1efcbb8284d32b56f1d853b0d5414.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_86bbe6ae6d644586867e00427a921b83.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_86d7f88354b140279332c77e04b2c448.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_86dba81717e04a9fa60aff50519548ee.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_86dd16c563f64c359ae8dffd52d915b3.jpg,AI,0.975000000000001,AI
+test_dataset/ai/syn_0.5_12_86e0d342424f412680ae631cc54f7dfa.jpg,Real,0.46,AI
+test_dataset/ai/syn_0.5_12_86e1cb0fed0a4f02a2c9d4253cacdb5a.jpg,AI,0.985,AI
+test_dataset/ai/syn_0.5_12_87ae610b3fd0436f984d76e704b14b58.jpg,Real,0.305,AI
+test_dataset/ai/syn_0.5_12_87b4bbe31c8344ab8633e61c9a04bb3b.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_87baf2782d594159b40ce5f0ef0699d6.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_87cf8d20c10b4ce9bf085a659c8e0d71.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_87d04710087e4191815f323e7963b04c.jpg,AI,0.685,AI
+test_dataset/ai/syn_0.5_12_87d25df5dabd4dffb09dda7807c07d84.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_87d7395e25e5488d8d0d56442f686dc1.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_87ddfdb67a8e4247a3fb21e39ec53879.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_88a73905732f42c795fb8f805d206d41.jpg,AI,0.715,AI
+test_dataset/ai/syn_0.5_12_88ac623d81ce46ddb7eeb0b798bfaeb6.jpg,AI,0.65,AI
+test_dataset/ai/syn_0.5_12_88ae7f7ea7844e63ad85ea3816c2d442.jpg,AI,0.94,AI
+test_dataset/ai/syn_0.5_12_88b6adee03d74814a867b29c1266cfcd.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_88b9d41c4d8448f9a6d0dc3f769cdb76.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_88ef234c1eb044a4aa7c63bcf9c13fa9.jpg,AI,0.975,AI
+test_dataset/ai/syn_0.5_12_88ef657ff431406bb91d4c3aea7a64bc.jpg,AI,0.96,AI
+test_dataset/ai/syn_0.5_12_88f140917d8e4e42a6fce01b30b6b45c.jpg,AI,0.785,AI
+test_dataset/ai/syn_0.5_12_88f194fd091f44ce877229bc2954a995.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_88fff594aefa4378b48a74b440cfef19.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_89bd6886fb704c17b6aff6c92f598473.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_89bfb0714f5347c7be4c0502914a140e.jpg,AI,0.74,AI
+test_dataset/ai/syn_0.5_12_89cc714186f9445b9145e1483f6de3e5.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_89d248cbe8c1476ba64010b2f8ca15c7.jpg,AI,0.665,AI
+test_dataset/ai/syn_0.5_12_89d770a925cc483cafc0a5e88efee7df.jpg,AI,0.875,AI
+test_dataset/ai/syn_0.5_12_89e3c06241854dbbaf5f703c1899ec18.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_89f02d2a4f404a4286beaab2f63681ee.jpg,Real,0.49,AI
+test_dataset/ai/syn_0.5_12_89f4bbc1782c47d79ccbd80c44cff2d1.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_89f58d63be584e8fb0021afef5550c89.jpg,AI,0.835,AI
+test_dataset/ai/syn_0.5_12_89f94a8d627549a29da83f3737636354.jpg,AI,0.525,AI
+test_dataset/ai/syn_0.5_12_90a4e97c07c944d08b5303061189c3b6.jpg,AI,0.7,AI
+test_dataset/ai/syn_0.5_12_90ab673b4ef64f2fbc2b33d5fa09d330.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_90ad31a4e3094deb8530b88bfcacfc4c.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_90b62627098e4ee28dcc00c3c2c7a8c9.jpg,AI,0.8,AI
+test_dataset/ai/syn_0.5_12_90cb355aaaea42439d0ce7c278e002bc.jpg,AI,0.505,AI
+test_dataset/ai/syn_0.5_12_90d14018813c4684aa80b4c04af1fc48.jpg,AI,0.81,AI
+test_dataset/ai/syn_0.5_12_90db1deb293f427aa642fab0b4948228.jpg,AI,0.815,AI
+test_dataset/ai/syn_0.5_12_90ddb4ed71d441c4a43d1cd1d950682d.jpg,AI,0.79,AI
+test_dataset/ai/syn_0.5_12_90e3c880dea6458cab02aa7f51107dfb.jpg,AI,0.715,AI
+test_dataset/ai/syn_0.5_12_90eca3af3f7842809fa197fd7822b0f8.jpg,AI,0.75,AI
+test_dataset/ai/syn_0.5_12_91a5cd7c3f1d4559b4aa63bb131d68b1.jpg,AI,0.735,AI
+test_dataset/ai/syn_0.5_12_91ae08a8b39243c8ab369bd82e6204bd.jpg,AI,1,AI
+test_dataset/ai/syn_0.5_12_91aecdd77d1d4f498da163a6cf392cd4.jpg,AI,0.745,AI
+test_dataset/ai/syn_0.5_12_91db18d9cd324684ae2158d6494822d2.jpg,AI,0.585,AI
+test_dataset/ai/syn_0.5_12_91dcb8eb576c441eb412d2eb71719b60.jpg,AI,0.945,AI
+test_dataset/ai/syn_0.5_12_91de852a2519497cbd7d4b185c42cc62.jpg,AI,0.955,AI
+test_dataset/ai/syn_0.5_12_91e07b4044b846f8bedf396dbb96d2c5.jpg,AI,0.56,AI
+test_dataset/ai/syn_0.5_12_91e36bf2ad094d0888b24968140307fc.jpg,Real,0.43,AI
+test_dataset/ai/syn_0.5_12_92abd7329ac94ea8a54f3ec89b7bee94.jpg,AI,0.705,AI
+test_dataset/ai/syn_0.5_12_92c15cf07afe45558354b237c9a33d55.jpg,AI,0.795,AI
+test_dataset/ai/syn_0.5_12_92c251a563134fc2838f929575cff875.jpg,AI,0.55,AI
+test_dataset/ai/syn_0.5_12_92cd5b52584c4ec6a7cf1e6780a5c842.jpg,AI,0.51,AI
+test_dataset/ai/syn_0.5_12_92d6559d2bc94250b77231d724113784.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_92f8bae6c3c54e7b92b61464cc1ae442.jpg,AI,0.92,AI
+test_dataset/ai/syn_0.5_12_93a1b8d986da492baae77194d6f5de96.jpg,AI,0.53,AI
+test_dataset/ai/syn_0.5_12_93adc60a957c4d199c053525fed95f4e.jpg,AI,0.565,AI
+test_dataset/ai/syn_0.5_12_93b43ca64fa24f27baf5de3d8c608116.jpg,AI,0.915,AI
+test_dataset/ai/syn_0.5_12_93b509f917d74f58a2d548d4436d6d9a.jpg,AI,0.81,AI
+test_dataset/ai/syn_0.5_12_93be5faa98be409283ed548b2a80e183.jpg,AI,0.545,AI
+test_dataset/ai/syn_0.5_12_93bed0b18fda4db99cbfe92a53e81c31.jpg,AI,0.915,AI
+test_dataset/ai/syn_0.5_12_93e6b7150623426c8dac8267317c4269.jpg,AI,0.785,AI
+test_dataset/ai/syn_0.5_12_93e98ba2dbfe42c79cc5b32ff3b98018.jpg,AI,0.745,AI
+test_dataset/ai/syn_0.5_12_93eac72484de4135b67b8faba8f11e47.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_93f40e8ce47841c98fc622013e33c65a.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_93fe9e0cc81d4b46bd9450e79bebc7fe.jpg,AI,0.99,AI
+test_dataset/ai/syn_0.5_12_94c401b9f47d48cfb127cea90e4eb972.jpg,AI,0.81,AI
+test_dataset/ai/syn_0.5_12_94c54f2220ad448ab4864a33b67e40e3.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_94c74593c6b7402a8d254a74f221091b.jpg,AI,0.755,AI
+test_dataset/ai/syn_0.5_12_94cac7fcc2b7440d9c8925383e899dd4.jpg,AI,0.97,AI
+test_dataset/ai/syn_0.5_12_94cb9a6cf1ce4e7d988639c66281c21e.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_94fe0ec7358d4a4898771e8f39f34b57.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_95a5ab6c8a5949cfa131e993f3cb14ad.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_95a902701cd643f3b6e5f7a1129fce87.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_95a9faf094c84f5d8146049f3b7ef830.jpg,Real,0.415,AI
+test_dataset/ai/syn_0.5_12_95d972bd02c14d00ae11ba736ae04ee3.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_95dfc15777cf42e4a052a2befce4a59e.jpg,AI,0.88,AI
+test_dataset/ai/syn_0.5_12_95e385033b4445a9860143a513527044.jpg,AI,0.92,AI
+test_dataset/ai/syn_0.5_12_95ea364e8a53497896ca32440bcaf2b1.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_95eb241d114b46608aaad89361106d3c.jpg,Real,0.45,AI
+test_dataset/ai/syn_0.5_12_96aaf116fdb743ee8d07292ec5678963.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_96bcab4898c44b119434abcd8705bf25.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_96c54cbccdd64de09aae7100555ff26c.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_96cd663c18634110a08060acfdd8b987.jpg,AI,0.84,AI
+test_dataset/ai/syn_0.5_12_96cf339cd9f54bfca36b3b2d87cdc7e1.jpg,AI,0.82,AI
+test_dataset/ai/syn_0.5_12_96e3070151814bd1852e9b771a2072cc.jpg,AI,0.93,AI
+test_dataset/ai/syn_0.5_12_96e8ebe03d704342b32be70e98309dfe.jpg,AI,0.925,AI
+test_dataset/ai/syn_0.5_12_96e8ee2d6e1e4a7381c204fb3611728a.jpg,AI,0.715,AI
+test_dataset/ai/syn_0.5_12_96efbba3d9ee4b999fce434ac7d9736a.jpg,AI,0.715,AI
+test_dataset/ai/syn_0.5_12_96fbd73861444beeb5f21dd98e3d6de6.jpg,AI,0.955,AI
+test_dataset/ai/syn_0.5_12_97af0ec60d8c4477a291ea29b8c804e9.jpg,AI,0.765,AI
+test_dataset/ai/syn_0.5_12_97b201a22da34892b4dea88511ed430a.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_97b6a3eff8c047fabe80c164c00d803d.jpg,AI,0.8,AI
+test_dataset/ai/syn_0.5_12_97b99cdf33b34a4d9835a9f5941a9490.jpg,AI,0.91,AI
+test_dataset/ai/syn_0.5_12_97c5119217b049afa055ce05e4ad36ef.jpg,AI,0.935,AI
+test_dataset/ai/syn_0.5_12_97ef541f812d4384af549b4f04a6c4e6.jpg,AI,0.795,AI
+test_dataset/ai/syn_0.5_12_97f358a8c5374a7d92073ab231521607.jpg,Real,0.34,AI
+test_dataset/ai/syn_0.5_12_97fa43e4d0e640f1b9a9777a7ecbcd67.jpg,AI,0.895,AI
+test_dataset/ai/syn_0.5_12_98a4a12177ac4f22981aadb0f2b7ee60.jpg,AI,0.685,AI
+test_dataset/ai/syn_0.5_12_98b1aa76c1e54cad81755e08a4e03a2c.jpg,AI,0.615,AI
+test_dataset/ai/syn_0.5_12_98b85ccddb844717ab3ff168ca4e05b4.jpg,AI,0.95,AI
+test_dataset/ai/syn_0.5_12_98b9e3470b18482b9b767d66ed1e5020.jpg,AI,0.695,AI
+test_dataset/ai/syn_0.5_12_98bb382333cb452595196ce9b0194f26.jpg,AI,0.78,AI
+test_dataset/ai/syn_0.5_12_98d4f86d481f431bb6c9ee481559070d.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_98e54c990b4b45778280cc48729fa94a.jpg,AI,0.92,AI
+test_dataset/ai/syn_0.5_12_98e7ec812ced42319cde13f185f04c49.jpg,AI,0.885,AI
+test_dataset/ai/syn_0.5_12_98ebcbe1881248da84fa57264329fb43.jpg,AI,0.85,AI
+test_dataset/ai/syn_0.5_12_98f6cb29b4964c288ebb5562cee4b23f.jpg,AI,0.92,AI
+test_dataset/ai/syn_0.5_12_98fae831ea0a4097b706c826cb5f9a96.jpg,AI,0.665,AI
+test_dataset/ai/syn_0.5_12_99a88367f30446398bde4dde338a815f.jpg,AI,0.919999999999999,AI
+test_dataset/ai/syn_0.5_12_99b9b191722240b7bba3ad11be4ed324.jpg,AI,0.565,AI
+test_dataset/ai/syn_0.5_12_99c02671138a491cb09b85907de21f32.jpg,AI,0.73,AI
+test_dataset/ai/syn_0.5_12_99c4239e410d4deda2da00159a08215e.jpg,AI,0.775,AI
+test_dataset/ai/syn_0.5_12_99c682a37a8b493283b33b8b85930aec.jpg,AI,0.9,AI
+test_dataset/ai/syn_0.5_12_99d537c7b7d5438ab20559a26f07f5b1.jpg,AI,0.87,AI
+test_dataset/ai/syn_0.5_12_99db70173b624c9a945c68a164eef362.jpg,AI,0.89,AI
+test_dataset/ai/syn_0.5_12_99e42e2b0ee04204822a5a8695f4fe04.jpg,AI,0.86,AI
+test_dataset/ai/syn_0.5_12_99eb0371a2cc4d8b8a0797b249ea85ad.jpg,AI,0.965,AI
+test_dataset/ai/syn_0.5_12_99fb414c2cfb468bb4ada3b7658d877d.jpg,AI,0.745,AI
+test_dataset/real/real (2431).png,Real,0.03,Real
+test_dataset/real/real (2432).png,Real,0.415,Real
+test_dataset/real/real (2433).png,Real,0.07,Real
+test_dataset/real/real (2434).png,Real,0.1,Real
+test_dataset/real/real (2435).png,AI,0.615,Real
+test_dataset/real/real (2440).png,Real,0,Real
+test_dataset/real/real (2441).png,AI,0.59,Real
+test_dataset/real/real (2442).png,Real,0,Real
+test_dataset/real/real (2443).png,Real,0.03,Real
+test_dataset/real/real (2444).png,Real,0.355,Real
+test_dataset/real/real (2449).png,Real,0.245,Real
+test_dataset/real/real (2450).png,Real,0.255,Real
+test_dataset/real/real (2451).png,Real,0.125,Real
+test_dataset/real/real (2452).png,Real,0.08,Real
+test_dataset/real/real (2453).png,Real,0.2,Real
+test_dataset/real/real (2458).png,AI,0.57,Real
+test_dataset/real/real (2459).png,Real,0.06,Real
+test_dataset/real/real (2460).png,Real,0.01,Real
+test_dataset/real/real (2461).png,Real,0.24,Real
+test_dataset/real/real (2462).png,Real,0.08,Real
+test_dataset/real/real (2467).png,Real,0.005,Real
+test_dataset/real/real (2468).png,Real,0.24,Real
+test_dataset/real/real (2469).png,Real,0.29,Real
+test_dataset/real/real (2470).png,Real,0.0999999999999999,Real
+test_dataset/real/real (2471).png,Real,0.435,Real
+test_dataset/real/real (2476).png,AI,0.63,Real
+test_dataset/real/real (2477).png,Real,0.035,Real
+test_dataset/real/real (2478).png,Real,0.02,Real
+test_dataset/real/real (2479).png,Real,0.055,Real
+test_dataset/real/real (2480).png,Real,0.12,Real
+test_dataset/real/real (2485).png,Real,0.2,Real
+test_dataset/real/real (2486).png,Real,0.07,Real
+test_dataset/real/real (2487).png,Real,0.045,Real
+test_dataset/real/real (2488).png,Real,0.075,Real
+test_dataset/real/real (2489).png,Real,0.045,Real
+test_dataset/real/real (2494).png,Real,0.375,Real
+test_dataset/real/real (2495).png,Real,0.265,Real
+test_dataset/real/real (2496).png,Real,0.05,Real
+test_dataset/real/real (2497).png,Real,0.05,Real
+test_dataset/real/real (2498).png,Real,0.34,Real
+test_dataset/real/real (2503).png,Real,0.06,Real
+test_dataset/real/real (2504).png,Real,0.07,Real
+test_dataset/real/real (2505).png,Real,0.16,Real
+test_dataset/real/real (2506).png,Real,0.07,Real
+test_dataset/real/real (2507).png,Real,0.03,Real
+test_dataset/real/real (2512).png,AI,0.63,Real
+test_dataset/real/real (2513).png,Real,0.015,Real
+test_dataset/real/real (2514).png,Real,0.175,Real
+test_dataset/real/real (2515).png,Real,0.335,Real
+test_dataset/real/real (2516).png,AI,0.715,Real
+test_dataset/real/real (2521).png,Real,0.04,Real
+test_dataset/real/real (2522).png,Real,0.22,Real
+test_dataset/real/real (2523).png,Real,0.285,Real
+test_dataset/real/real (2524).png,Real,0.025,Real
+test_dataset/real/real (2525).png,Real,0.005,Real
+test_dataset/real/real (2530).png,Real,0.05,Real
+test_dataset/real/real (2531).png,Real,0.455,Real
+test_dataset/real/real (2532).png,Real,0.32,Real
+test_dataset/real/real (2533).png,Real,0.43,Real
+test_dataset/real/real (2534).png,Real,0.325,Real
+test_dataset/real/real (2539).png,Real,0.105,Real
+test_dataset/real/real (2540).png,Real,0.455,Real
+test_dataset/real/real (2541).png,Real,0.21,Real
+test_dataset/real/real (2542).png,Real,0.125,Real
+test_dataset/real/real (2543).png,Real,0.06,Real
+test_dataset/real/real (2548).png,Real,0.005,Real
+test_dataset/real/real (2549).png,AI,0.525,Real
+test_dataset/real/real (2550).png,Real,0.13,Real
+test_dataset/real/real (2551).png,Real,0.145,Real
+test_dataset/real/real (2552).png,Real,0.19,Real
+test_dataset/real/real (2557).png,Real,0.235,Real
+test_dataset/real/real (2558).png,Real,0.46,Real
+test_dataset/real/real (2559).png,Real,0.045,Real
+test_dataset/real/real (2560).png,Real,0.1,Real
+test_dataset/real/real (2561).png,Real,0.035,Real
+test_dataset/real/real (2566).png,Real,0.035,Real
+test_dataset/real/real (2567).png,Real,0.025,Real
+test_dataset/real/real (2568).png,Real,0,Real
+test_dataset/real/real (2569).png,AI,0.52,Real
+test_dataset/real/real (2570).png,Real,0.455,Real
+test_dataset/real/real (2575).png,Real,0.025,Real
+test_dataset/real/real (2576).png,Real,0.09,Real
+test_dataset/real/real (2577).png,Real,0.33,Real
+test_dataset/real/real (2578).png,Real,0.01,Real
+test_dataset/real/real (2579).png,Real,0.13,Real
+test_dataset/real/real (2584).png,Real,0.41,Real
+test_dataset/real/real (2585).png,Real,0.315,Real
+test_dataset/real/real (2586).png,Real,0.19,Real
+test_dataset/real/real (2587).png,Real,0.2,Real
+test_dataset/real/real (2588).png,Real,0,Real
+test_dataset/real/real (2593).png,Real,0.24,Real
+test_dataset/real/real (2594).png,Real,0.13,Real
+test_dataset/real/real (2595).png,Real,0.11,Real
+test_dataset/real/real (2596).png,Real,0.005,Real
+test_dataset/real/real (2597).png,Real,0.02,Real
+test_dataset/real/real (2602).png,Real,0.015,Real
+test_dataset/real/real (2603).png,Real,0.1,Real
+test_dataset/real/real (2604).png,Real,0.435,Real
+test_dataset/real/real (2605).png,Real,0.075,Real
+test_dataset/real/real (2606).png,Real,0.35,Real
+test_dataset/real/real (2611).png,AI,0.505,Real
+test_dataset/real/real (2612).png,Real,0,Real
+test_dataset/real/real (2613).png,Real,0.045,Real
+test_dataset/real/real (2614).png,AI,0.795,Real
+test_dataset/real/real (2615).png,Real,0.125,Real
+test_dataset/real/real (2620).png,Real,0.045,Real
+test_dataset/real/real (2621).png,Real,0.41,Real
+test_dataset/real/real (2622).png,AI,0.66,Real
+test_dataset/real/real (2623).png,Real,0.09,Real
+test_dataset/real/real (2624).png,Real,0.18,Real
+test_dataset/real/real (2629).png,Real,0.035,Real
+test_dataset/real/real (2630).png,Real,0.175,Real
+test_dataset/real/real (2631).png,Real,0.16,Real
+test_dataset/real/real (2632).png,Real,0.215,Real
+test_dataset/real/real (2633).png,Real,0.46,Real
+test_dataset/real/real (2638).png,Real,0.44,Real
+test_dataset/real/real (2639).png,Real,0.48,Real
+test_dataset/real/real (2640).png,Real,0.02,Real
+test_dataset/real/real (2641).png,Real,0.09,Real
+test_dataset/real/real (2642).png,Real,0.07,Real
+test_dataset/real/real (2647).png,Real,0.15,Real
+test_dataset/real/real (2648).png,Real,0,Real
+test_dataset/real/real (2649).png,Real,0.295,Real
+test_dataset/real/real (2650).png,Real,0.01,Real
+test_dataset/real/real (2651).png,Real,0.03,Real
+test_dataset/real/real (2656).png,Real,0.02,Real
+test_dataset/real/real (2657).png,Real,0.0750000000000001,Real
+test_dataset/real/real (2658).png,Real,0.17,Real
+test_dataset/real/real (2659).png,Real,0.0900000000000001,Real
+test_dataset/real/real (2660).png,Real,0.1,Real
+test_dataset/real/real (2665).png,Real,0.11,Real
+test_dataset/real/real (2666).png,Real,0.075,Real
+test_dataset/real/real (2667).png,Real,0.065,Real
+test_dataset/real/real (2668).png,Real,0.4,Real
+test_dataset/real/real (2669).png,Real,0.23,Real
+test_dataset/real/real (2674).png,Real,0.015,Real
+test_dataset/real/real (2675).png,AI,0.6,Real
+test_dataset/real/real (2676).png,AI,0.524999999999999,Real
+test_dataset/real/real (2677).png,Real,0.2,Real
+test_dataset/real/real (2678).png,Real,0.3,Real
+test_dataset/real/real (2683).png,Real,0.02,Real
+test_dataset/real/real (2684).png,Real,0.06,Real
+test_dataset/real/real (2685).png,Real,0.06,Real
+test_dataset/real/real (2686).png,Real,0.065,Real
+test_dataset/real/real (2687).png,Real,0.005,Real
+test_dataset/real/real (2692).png,Real,0.235,Real
+test_dataset/real/real (2693).png,Real,0.16,Real
+test_dataset/real/real (2694).png,Real,0.005,Real
+test_dataset/real/real (2695).png,Real,0.145,Real
+test_dataset/real/real (2696).png,Real,0.125,Real
+test_dataset/real/real (2701).png,Real,0.06,Real
+test_dataset/real/real (2702).png,Real,0,Real
+test_dataset/real/real (2703).png,Real,0.2,Real
+test_dataset/real/real (2704).png,AI,0.555,Real
+test_dataset/real/real (2705).png,Real,0.155,Real
+test_dataset/real/real (2710).png,Real,0.2,Real
+test_dataset/real/real (2711).png,Real,0.05,Real
+test_dataset/real/real (2712).png,Real,0,Real
+test_dataset/real/real (2713).png,Real,0.055,Real
+test_dataset/real/real (2714).png,Real,0.025,Real
+test_dataset/real/real (2719).png,Real,0.04,Real
+test_dataset/real/real (2720).png,Real,0.09,Real
+test_dataset/real/real (2721).png,Real,0.005,Real
+test_dataset/real/real (2722).png,Real,0.145,Real
+test_dataset/real/real (2723).png,Real,0.32,Real
+test_dataset/real/real (2728).png,Real,0.28,Real
+test_dataset/real/real (2729).png,Real,0,Real
+test_dataset/real/real (2730).png,AI,0.52,Real
+test_dataset/real/real (2731).png,AI,0.785,Real
+test_dataset/real/real (2732).png,Real,0.31,Real
+test_dataset/real/real (2737).png,Real,0.445,Real
+test_dataset/real/real (2738).png,Real,0.02,Real
+test_dataset/real/real (2739).png,Real,0.03,Real
+test_dataset/real/real (2740).png,Real,0,Real
+test_dataset/real/real (2741).png,Real,0.085,Real
+test_dataset/real/real (2746).png,Real,0.065,Real
+test_dataset/real/real (2747).png,Real,0.14,Real
+test_dataset/real/real (2748).png,Real,0.055,Real
+test_dataset/real/real (2749).png,Real,0.19,Real
+test_dataset/real/real (2750).png,Real,0.135,Real
+test_dataset/real/real (2755).png,Real,0.07,Real
+test_dataset/real/real (2756).png,AI,0.505,Real
+test_dataset/real/real (2757).png,Real,0.36,Real
+test_dataset/real/real (2758).png,Real,0.06,Real
+test_dataset/real/real (2759).png,Real,0.275,Real
+test_dataset/real/real (2764).png,Real,0.095,Real
+test_dataset/real/real (2765).png,Real,0.095,Real
+test_dataset/real/real (2766).png,Real,0.005,Real
+test_dataset/real/real (2767).png,Real,0.205,Real
+test_dataset/real/real (2768).png,Real,0.165,Real
+test_dataset/real/real (2773).png,AI,0.73,Real
+test_dataset/real/real (2774).png,Real,0,Real
+test_dataset/real/real (2775).png,Real,0.015,Real
+test_dataset/real/real (2776).png,Real,0.02,Real
+test_dataset/real/real (2777).png,Real,0.23,Real
+test_dataset/real/real (2782).png,Real,0.12,Real
+test_dataset/real/real (2783).png,AI,0.589999999999999,Real
+test_dataset/real/real (2784).png,Real,0.215,Real
+test_dataset/real/real (2785).png,Real,0,Real
+test_dataset/real/real (2786).png,Real,0.14,Real
+test_dataset/real/real (2791).png,Real,0.125,Real
+test_dataset/real/real (2792).png,Real,0.075,Real
+test_dataset/real/real (2793).png,Real,0.22,Real
+test_dataset/real/real (2794).png,Real,0.105,Real
+test_dataset/real/real (2795).png,AI,0.74,Real
+test_dataset/real/real (2800).png,Real,0.055,Real
+test_dataset/real/real (2801).png,Real,0.04,Real
+test_dataset/real/real (2802).png,Real,0.125,Real
+test_dataset/real/real (2803).png,Real,0.34,Real
+test_dataset/real/real (2804).png,AI,0.530000000000001,Real
+test_dataset/real/real (2809).png,AI,0.52,Real
+test_dataset/real/real (2810).png,AI,0.845,Real
+test_dataset/real/real (2811).png,Real,0.045,Real
+test_dataset/real/real (2812).png,Real,0.19,Real
+test_dataset/real/real (2813).png,Real,0.47,Real
+test_dataset/real/real (2818).png,Real,0.305,Real
+test_dataset/real/real (2819).png,Real,0.37,Real
+test_dataset/real/real (2820).png,Real,0.18,Real
+test_dataset/real/real (2821).png,AI,0.685,Real
+test_dataset/real/real (2822).png,Real,0.05,Real
+test_dataset/real/real (2827).png,Real,0.215,Real
+test_dataset/real/real (2828).png,Real,0.03,Real
+test_dataset/real/real (2829).png,Real,0.395,Real
+test_dataset/real/real (2830).png,Real,0.33,Real
+test_dataset/real/real (2831).png,Real,0.165,Real
+test_dataset/real/real (2836).png,Real,0.145,Real
+test_dataset/real/real (2837).png,Real,0.17,Real
+test_dataset/real/real (2838).png,Real,0.225,Real
+test_dataset/real/real (2839).png,Real,0.06,Real
+test_dataset/real/real (2840).png,Real,0.28,Real
+test_dataset/real/real (2845).png,AI,0.51,Real
+test_dataset/real/real (2846).png,Real,0.02,Real
+test_dataset/real/real (2847).png,Real,0.005,Real
+test_dataset/real/real (2848).png,Real,0.27,Real
+test_dataset/real/real (2849).png,Real,0.26,Real
+test_dataset/real/real (2854).png,Real,0.13,Real
+test_dataset/real/real (2855).png,Real,0.04,Real
+test_dataset/real/real (2856).png,Real,0.04,Real
+test_dataset/real/real (2857).png,Real,0.14,Real
+test_dataset/real/real (2858).png,Real,0.255,Real
+test_dataset/real/real (2863).png,Real,0.015,Real
+test_dataset/real/real (2864).png,Real,0.49,Real
+test_dataset/real/real (2865).png,Real,0.03,Real
+test_dataset/real/real (2866).png,Real,0.035,Real
+test_dataset/real/real (2867).png,Real,0.125,Real
+test_dataset/real/real (2872).png,Real,0.07,Real
+test_dataset/real/real (2873).png,Real,0.15,Real
+test_dataset/real/real (2874).png,Real,0.28,Real
+test_dataset/real/real (2875).png,AI,0.525,Real
+test_dataset/real/real (2876).png,Real,0.41,Real
+test_dataset/real/real (2881).png,Real,0.265,Real
+test_dataset/real/real (2882).png,Real,0,Real
+test_dataset/real/real (2883).png,AI,0.575,Real
+test_dataset/real/real (2884).png,Real,0.085,Real
+test_dataset/real/real (2885).png,Real,0.255,Real
+test_dataset/real/real (2890).png,Real,0.12,Real
+test_dataset/real/real (2891).png,Real,0.285,Real
+test_dataset/real/real (2892).png,Real,0.025,Real
+test_dataset/real/real (2893).png,AI,0.66,Real
+test_dataset/real/real (2894).png,Real,0.17,Real
+test_dataset/real/real (2899).png,Real,0.335,Real
+test_dataset/real/real (2900).png,Real,0.195,Real
+test_dataset/real/real (2901).png,Real,0.33,Real
+test_dataset/real/real (2902).png,Real,0.1,Real
+test_dataset/real/real (2903).png,Real,0.205,Real
+test_dataset/real/real (2908).png,Real,0.115,Real
+test_dataset/real/real (2909).png,Real,0.405,Real
+test_dataset/real/real (2910).png,Real,0.385,Real
+test_dataset/real/real (2911).png,Real,0.3,Real
+test_dataset/real/real (2912).png,Real,0.04,Real
+test_dataset/real/real (2917).png,Real,0.005,Real
+test_dataset/real/real (2918).png,Real,0.035,Real
+test_dataset/real/real (2919).png,Real,0.115,Real
+test_dataset/real/real (2920).png,Real,0.195,Real
+test_dataset/real/real (2921).png,Real,0.02,Real
+test_dataset/real/real (2926).png,AI,0.655,Real
+test_dataset/real/real (2927).png,Real,0.165,Real
+test_dataset/real/real (2928).png,AI,0.66,Real
+test_dataset/real/real (2929).png,Real,0.005,Real
+test_dataset/real/real (2930).png,Real,0.02,Real
+test_dataset/real/real (2935).png,Real,0.41,Real
+test_dataset/real/real (2936).png,Real,0.085,Real
+test_dataset/real/real (2937).png,Real,0.205,Real
+test_dataset/real/real (2938).png,Real,0.185,Real
+test_dataset/real/real (2939).png,Real,0.02,Real
+test_dataset/real/real (2944).png,Real,0.25,Real
+test_dataset/real/real (2945).png,Real,0.285,Real
+test_dataset/real/real (2946).png,Real,0.445,Real
+test_dataset/real/real (2947).png,Real,0.16,Real
+test_dataset/real/real (2948).png,Real,0.1,Real
+test_dataset/real/real (2953).png,Real,0.15,Real
+test_dataset/real/real (2954).png,Real,0.125,Real
+test_dataset/real/real (2955).png,Real,0.34,Real
+test_dataset/real/real (2956).png,Real,0.085,Real
+test_dataset/real/real (2957).png,Real,0.03,Real
+test_dataset/real/real (2962).png,Real,0.01,Real
+test_dataset/real/real (2963).png,Real,0.375,Real
+test_dataset/real/real (2964).png,Real,0.185,Real
+test_dataset/real/real (2965).png,Real,0.055,Real
+test_dataset/real/real (2966).png,Real,0.265,Real
+test_dataset/real/real (2971).png,Real,0.25,Real
+test_dataset/real/real (2972).png,Real,0.15,Real
+test_dataset/real/real (2973).png,Real,0.005,Real
+test_dataset/real/real (2974).png,AI,0.605,Real
+test_dataset/real/real (2975).png,Real,0.265,Real
+test_dataset/real/real (2980).png,Real,0.05,Real
+test_dataset/real/real (2981).png,Real,0.145,Real
+test_dataset/real/real (2982).png,Real,0.025,Real
+test_dataset/real/real (2983).png,Real,0.065,Real
+test_dataset/real/real (2984).png,Real,0.06,Real
+test_dataset/real/real (2989).png,Real,0.12,Real
+test_dataset/real/real (2990).png,Real,0.235,Real
+test_dataset/real/real (2991).png,Real,0.115,Real
+test_dataset/real/real (2992).png,Real,0.01,Real
+test_dataset/real/real (2993).png,Real,0.005,Real
+test_dataset/real/real (2998).png,Real,0.49,Real
+test_dataset/real/real (2999).png,Real,0.25,Real
+test_dataset/real/real (3000).png,Real,0.17,Real
+test_dataset/real/real (3001).png,Real,0.01,Real
+test_dataset/real/real (3002).png,Real,0.415,Real
+test_dataset/real/real (3007).png,Real,0.185,Real
+test_dataset/real/real (3008).png,Real,0.305,Real
+test_dataset/real/real (3009).png,Real,0.285,Real
+test_dataset/real/real (3010).png,Real,0.06,Real
+test_dataset/real/real (3011).png,Real,0.135,Real
+test_dataset/real/real (3016).png,Real,0.01,Real
+test_dataset/real/real (3017).png,Real,0.005,Real
+test_dataset/real/real (3018).png,Real,0.205,Real
+test_dataset/real/real (3019).png,AI,0.605,Real
+test_dataset/real/real (3020).png,Real,0.08,Real
+test_dataset/real/real (3025).png,Real,0.14,Real
+test_dataset/real/real (3026).png,AI,0.605,Real
+test_dataset/real/real (3027).png,Real,0,Real
+test_dataset/real/real (3028).png,Real,0.12,Real
+test_dataset/real/real (3029).png,Real,0.275,Real
+test_dataset/real/real (3034).png,Real,0,Real
+test_dataset/real/real (3035).png,Real,0.29,Real
+test_dataset/real/real (3036).png,Real,0.21,Real
+test_dataset/real/real (3037).png,Real,0.065,Real
+test_dataset/real/real (3038).png,Real,0.01,Real
+test_dataset/real/real (3043).png,Real,0.45,Real
+test_dataset/real/real (3044).png,Real,0.345,Real
+test_dataset/real/real (3045).png,Real,0.09,Real
+test_dataset/real/real (3046).png,Real,0.015,Real
+test_dataset/real/real (3047).png,Real,0.025,Real
+test_dataset/real/real (3052).png,Real,0.115,Real
+test_dataset/real/real (3053).png,Real,0.055,Real
+test_dataset/real/real (3054).png,Real,0.12,Real
+test_dataset/real/real (3055).png,AI,0.525,Real
+test_dataset/real/real (3056).png,Real,0.015,Real
+test_dataset/real/real (3061).png,Real,0.04,Real
+test_dataset/real/real (3062).png,Real,0.125,Real
+test_dataset/real/real (3063).png,Real,0.13,Real
+test_dataset/real/real (3064).png,Real,0.035,Real
+test_dataset/real/real (3065).png,Real,0.08,Real
+test_dataset/real/real (3070).png,Real,0.385,Real
+test_dataset/real/real (3071).png,Real,0.15,Real
+test_dataset/real/real (3072).png,Real,0.295,Real
+test_dataset/real/real (3073).png,Real,0.165,Real
+test_dataset/real/real (3074).png,Real,0.14,Real
+test_dataset/real/real (3079).png,AI,0.565,Real
+test_dataset/real/real (3080).png,AI,0.65,Real
+test_dataset/real/real (3081).png,Real,0.35,Real
+test_dataset/real/real (3082).png,Real,0.005,Real
+test_dataset/real/real (3083).png,Real,0.16,Real
+test_dataset/real/real (3088).png,AI,0.5,Real
+test_dataset/real/real (3089).png,Real,0.095,Real
+test_dataset/real/real (3090).png,Real,0,Real
+test_dataset/real/real (3091).png,Real,0,Real
+test_dataset/real/real (3092).png,Real,0.185,Real
+test_dataset/real/real (3097).png,Real,0.455,Real
+test_dataset/real/real (3098).png,Real,0.075,Real
+test_dataset/real/real (3099).png,Real,0.13,Real
+test_dataset/real/real (3100).png,Real,0.15,Real
+test_dataset/real/real (3101).png,AI,0.565,Real
+test_dataset/real/real (3106).png,Real,0.05,Real
+test_dataset/real/real (3107).png,Real,0.08,Real
+test_dataset/real/real (3108).png,Real,0.16,Real
+test_dataset/real/real (3109).png,Real,0.015,Real
+test_dataset/real/real (3110).png,Real,0.485,Real
+test_dataset/real/real (3115).png,Real,0.01,Real
+test_dataset/real/real (3116).png,Real,0.22,Real
+test_dataset/real/real (3117).png,Real,0,Real
+test_dataset/real/real (3118).png,Real,0.03,Real
+test_dataset/real/real (3119).png,AI,0.59,Real
+test_dataset/real/real (3124).png,Real,0.3,Real
+test_dataset/real/real (3125).png,Real,0.0799999999999999,Real
+test_dataset/real/real (3126).png,Real,0.29,Real
+test_dataset/real/real (3127).png,Real,0.07,Real
+test_dataset/real/real (3128).png,Real,0.08,Real
+test_dataset/real/real (3133).png,Real,0.02,Real
+test_dataset/real/real (3134).png,Real,0.105,Real
+test_dataset/real/real (3135).png,Real,0.455,Real
+test_dataset/real/real (3136).png,Real,0,Real
+test_dataset/real/real (3137).png,AI,0.54,Real
+test_dataset/real/real (3142).png,Real,0.085,Real
+test_dataset/real/real (3143).png,Real,0.005,Real
+test_dataset/real/real (3144).png,Real,0.44,Real
+test_dataset/real/real (3145).png,Real,0.095,Real
+test_dataset/real/real (3146).png,Real,0.205,Real
+test_dataset/real/real (3151).png,Real,0.11,Real
+test_dataset/real/real (3152).png,Real,0.3,Real
+test_dataset/real/real (3153).png,Real,0.04,Real
+test_dataset/real/real (3154).png,Real,0.255,Real
+test_dataset/real/real (3155).png,Real,0.095,Real
+test_dataset/real/real (3160).png,Real,0.17,Real
+test_dataset/real/real (3161).png,Real,0.195,Real
+test_dataset/real/real (3162).png,Real,0,Real
+test_dataset/real/real (3163).png,Real,0.23,Real
+test_dataset/real/real (3164).png,Real,0.045,Real
+test_dataset/real/real (3169).png,Real,0.34,Real
+test_dataset/real/real (3170).png,Real,0.37,Real
+test_dataset/real/real (3171).png,Real,0.175,Real
+test_dataset/real/real (3172).png,Real,0.09,Real
+test_dataset/real/real (3173).png,Real,0,Real
+test_dataset/real/real (3178).png,Real,0.43,Real
+test_dataset/real/real (3179).png,Real,0.0900000000000001,Real
+test_dataset/real/real (3180).png,Real,0.005,Real
+test_dataset/real/real (3181).png,Real,0.01,Real
+test_dataset/real/real (3182).png,Real,0.07,Real
+test_dataset/real/real (3187).png,Real,0.47,Real
+test_dataset/real/real (3188).png,Real,0.01,Real
+test_dataset/real/real (3189).png,Real,0,Real
+test_dataset/real/real (3190).png,Real,0.08,Real
+test_dataset/real/real (3191).png,Real,0,Real
+test_dataset/real/real (3196).png,Real,0.12,Real
+test_dataset/real/real (3197).png,Real,0.005,Real
+test_dataset/real/real (3198).png,Real,0.435,Real
+test_dataset/real/real (3199).png,Real,0.14,Real
+test_dataset/real/real (3200).png,Real,0.13,Real
+test_dataset/real/real (3205).png,Real,0.02,Real
+test_dataset/real/real (3206).png,Real,0.1,Real
+test_dataset/real/real (3207).png,Real,0.15,Real
+test_dataset/real/real (3208).png,Real,0.095,Real
+test_dataset/real/real (3209).png,Real,0.34,Real
+test_dataset/real/real (3214).png,Real,0,Real
+test_dataset/real/real (3215).png,Real,0.235,Real
+test_dataset/real/real (3216).png,Real,0.025,Real
+test_dataset/real/real (3217).png,Real,0.05,Real
+test_dataset/real/real (3218).png,Real,0.015,Real
+test_dataset/real/real (3223).png,AI,0.56,Real
+test_dataset/real/real (3224).png,Real,0.455,Real
+test_dataset/real/real (3225).png,Real,0.065,Real
+test_dataset/real/real (3226).png,Real,0.02,Real
+test_dataset/real/real (3227).png,Real,0,Real
+test_dataset/real/real (3232).png,Real,0.495,Real
+test_dataset/real/real (3233).png,Real,0.04,Real
+test_dataset/real/real (3234).png,Real,0.02,Real
+test_dataset/real/real (3235).png,Real,0.38,Real
+test_dataset/real/real (3236).png,Real,0.235,Real
+test_dataset/real/real (3241).png,Real,0.36,Real
+test_dataset/real/real (3242).png,Real,0.175,Real
+test_dataset/real/real (3243).png,Real,0.155,Real
+test_dataset/real/real (3244).png,Real,0.01,Real
+test_dataset/real/real (3245).png,Real,0.01,Real
+test_dataset/real/real (3250).png,Real,0.345,Real
+test_dataset/real/real (3251).png,Real,0.265,Real
+test_dataset/real/real (3252).png,Real,0.03,Real
+test_dataset/real/real (3253).png,Real,0.04,Real
+test_dataset/real/real (3254).png,Real,0.12,Real
+test_dataset/real/real (3259).png,Real,0.025,Real
+test_dataset/real/real (3260).png,Real,0.04,Real
+test_dataset/real/real (3261).png,Real,0.26,Real
+test_dataset/real/real (3262).png,Real,0.23,Real
+test_dataset/real/real (3263).png,Real,0.25,Real
+test_dataset/real/real (3268).png,Real,0.13,Real
+test_dataset/real/real (3269).png,Real,0.21,Real
+test_dataset/real/real (3270).png,Real,0.435,Real
+test_dataset/real/real (3271).png,Real,0.02,Real
+test_dataset/real/real (3272).png,Real,0.05,Real
+test_dataset/real/real (3277).png,Real,0.315,Real
+test_dataset/real/real (3278).png,Real,0,Real
+test_dataset/real/real (3279).png,Real,0.03,Real
+test_dataset/real/real (3280).png,Real,0.275,Real
+test_dataset/real/real (3281).png,Real,0.085,Real
+test_dataset/real/real (3286).png,Real,0.06,Real
+test_dataset/real/real (3287).png,Real,0.445,Real
+test_dataset/real/real (3288).png,Real,0.045,Real
+test_dataset/real/real (3289).png,Real,0.18,Real
+test_dataset/real/real (3290).png,Real,0,Real
+test_dataset/real/real (3295).png,Real,0.365,Real
+test_dataset/real/real (3296).png,Real,0.01,Real
+test_dataset/real/real (3297).png,Real,0.075,Real
+test_dataset/real/real (3298).png,Real,0.025,Real
+test_dataset/real/real (3299).png,Real,0.265,Real
+test_dataset/real/real (3304).png,Real,0.005,Real
+test_dataset/real/real (3305).png,Real,0.12,Real
+test_dataset/real/real (3306).png,Real,0.13,Real
+test_dataset/real/real (3307).png,Real,0.015,Real
+test_dataset/real/real (3308).png,AI,0.584999999999999,Real
+test_dataset/real/real (3313).png,Real,0.005,Real
+test_dataset/real/real (3314).png,Real,0.005,Real
+test_dataset/real/real (3315).png,Real,0.16,Real
+test_dataset/real/real (3316).png,Real,0.075,Real
+test_dataset/real/real (3317).png,Real,0.06,Real
+test_dataset/real/real (3322).png,Real,0.02,Real
+test_dataset/real/real (3323).png,Real,0.025,Real
+test_dataset/real/real (3324).png,Real,0,Real
+test_dataset/real/real (3325).png,Real,0.185,Real
+test_dataset/real/real (3326).png,Real,0.465,Real
+test_dataset/real/real (3331).png,Real,0.135,Real
+test_dataset/real/real (3332).png,Real,0.07,Real
+test_dataset/real/real (3333).png,Real,0.005,Real
+test_dataset/real/real (3334).png,Real,0.425,Real
+test_dataset/real/real (3335).png,Real,0.23,Real
+test_dataset/real/real (3340).png,Real,0.265,Real
+test_dataset/real/real (3341).png,AI,0.57,Real
+test_dataset/real/real (3342).png,AI,0.53,Real
+test_dataset/real/real (3343).png,Real,0.14,Real
+test_dataset/real/real (3344).png,Real,0.395,Real
+test_dataset/real/real (3349).png,Real,0.275,Real
+test_dataset/real/real (3350).png,Real,0,Real
+test_dataset/real/real (3351).png,Real,0.055,Real
+test_dataset/real/real (3352).png,Real,0.39,Real
+test_dataset/real/real (3353).png,Real,0.205,Real
+test_dataset/real/real (3358).png,Real,0.15,Real
+test_dataset/real/real (3359).png,AI,0.604999999999999,Real
+test_dataset/real/real (3360).png,Real,0.005,Real
+test_dataset/real/real (3361).png,Real,0.25,Real
+test_dataset/real/real (3362).png,Real,0.01,Real
+test_dataset/real/real (3367).png,Real,0.0799999999999999,Real
+test_dataset/real/real (3368).png,Real,0.3,Real
+test_dataset/real/real (3369).png,Real,0.005,Real
+test_dataset/real/real (3370).png,Real,0.18,Real
+test_dataset/real/real (3371).png,Real,0.13,Real
+test_dataset/real/real (3376).png,Real,0,Real
+test_dataset/real/real (3377).png,Real,0.48,Real
+test_dataset/real/real (3378).png,Real,0.06,Real
+test_dataset/real/real (3379).png,AI,0.645,Real
+test_dataset/real/real (3380).png,Real,0.035,Real
+test_dataset/real/real (3385).png,Real,0.005,Real
+test_dataset/real/real (3386).png,AI,0.535,Real
+test_dataset/real/real (3387).png,Real,0.18,Real
+test_dataset/real/real (3388).png,Real,0.43,Real
+test_dataset/real/real (3389).png,Real,0.02,Real
+test_dataset/real/real (3394).png,Real,0.205,Real
+test_dataset/real/real (3395).png,AI,0.54,Real
+test_dataset/real/real (3396).png,Real,0.135,Real
+test_dataset/real/real (3397).png,Real,0.005,Real
+test_dataset/real/real (3398).png,Real,0.01,Real
+test_dataset/real/real (3403).png,Real,0.02,Real
+test_dataset/real/real (3404).png,Real,0.045,Real
+test_dataset/real/real (3405).png,Real,0.015,Real
+test_dataset/real/real (3406).png,Real,0.155,Real
+test_dataset/real/real (3407).png,Real,0.5,Real
+test_dataset/real/real (3412).png,Real,0.005,Real
+test_dataset/real/real (3413).png,Real,0.11,Real
+test_dataset/real/real (3414).png,Real,0.005,Real
+test_dataset/real/real (3415).png,Real,0.225,Real
+test_dataset/real/real (3416).png,Real,0.425,Real
+test_dataset/real/real (3421).png,Real,0.33,Real
+test_dataset/real/real (3422).png,Real,0.035,Real
+test_dataset/real/real (3423).png,Real,0,Real
+test_dataset/real/real (3424).png,Real,0.23,Real
+test_dataset/real/real (3425).png,Real,0.17,Real
+test_dataset/real/real (3430).png,Real,0.035,Real
+test_dataset/real/real (3431).png,Real,0.23,Real
+test_dataset/real/real (3432).png,Real,0.165,Real
+test_dataset/real/real (3433).png,Real,0.005,Real
+test_dataset/real/real (3434).png,Real,0.37,Real
+test_dataset/real/real (3439).png,Real,0.04,Real
+test_dataset/real/real (3440).png,Real,0.005,Real
+test_dataset/real/real (3441).png,Real,0.24,Real
+test_dataset/real/real (3442).png,Real,0.195,Real
+test_dataset/real/real (3443).png,AI,0.59,Real
+test_dataset/real/real (3448).png,Real,0.23,Real
+test_dataset/real/real (3449).png,Real,0.11,Real
+test_dataset/real/real (3450).png,Real,0.025,Real
+test_dataset/real/real (3451).png,Real,0.335,Real
+test_dataset/real/real (3452).png,Real,0.06,Real
+test_dataset/real/real (3457).png,Real,0.3,Real
+test_dataset/real/real (3458).png,AI,0.93,Real
+test_dataset/real/real (3459).png,Real,0.415,Real
+test_dataset/real/real (3460).png,Real,0.015,Real
+test_dataset/real/real (3461).png,Real,0.035,Real
+test_dataset/real/real (3466).png,Real,0,Real
+test_dataset/real/real (3467).png,Real,0.23,Real
+test_dataset/real/real (3468).png,Real,0.05,Real
+test_dataset/real/real (3469).png,Real,0.44,Real
+test_dataset/real/real (3470).png,Real,0.15,Real
+test_dataset/real/real (3475).png,Real,0.145,Real
+test_dataset/real/real (3476).png,AI,0.525,Real
+test_dataset/real/real (3477).png,Real,0.05,Real
+test_dataset/real/real (3478).png,Real,0.39,Real
+test_dataset/real/real (3479).png,Real,0.02,Real
+test_dataset/real/real (3484).png,Real,0.03,Real
+test_dataset/real/real (3485).png,Real,0.025,Real
+test_dataset/real/real (3486).png,Real,0.055,Real
+test_dataset/real/real (3487).png,Real,0.015,Real
+test_dataset/real/real (3488).png,Real,0.05,Real
+test_dataset/real/real (3493).png,Real,0,Real
+test_dataset/real/real (3494).png,AI,0.54,Real
+test_dataset/real/real (3495).png,Real,0.085,Real
+test_dataset/real/real (3496).png,Real,0.225,Real
+test_dataset/real/real (3497).png,Real,0.04,Real
+test_dataset/real/real (3502).png,Real,0.23,Real
+test_dataset/real/real (3503).png,Real,0.07,Real
+test_dataset/real/real (3504).png,Real,0.425,Real
+test_dataset/real/real (3505).png,Real,0.345,Real
+test_dataset/real/real (3506).png,Real,0.43,Real
+test_dataset/real/real (3511).png,Real,0.09,Real
+test_dataset/real/real (3512).png,Real,0.13,Real
+test_dataset/real/real (3513).png,Real,0.19,Real
+test_dataset/real/real (3514).png,AI,0.68,Real
+test_dataset/real/real (3515).png,AI,0.87,Real
+test_dataset/real/real (3520).png,Real,0.02,Real
+test_dataset/real/real (3521).png,Real,0.08,Real
+test_dataset/real/real (3522).png,Real,0.05,Real
+test_dataset/real/real (3523).png,Real,0.13,Real
+test_dataset/real/real (3524).png,Real,0.01,Real
+test_dataset/real/real (3529).png,Real,0.135,Real
+test_dataset/real/real (3530).png,AI,0.885,Real
+test_dataset/real/real (3531).png,Real,0.07,Real
+test_dataset/real/real (3532).png,Real,0.475,Real
+test_dataset/real/real (3533).png,Real,0.03,Real
+test_dataset/real/real (3538).png,Real,0.135,Real
+test_dataset/real/real (3539).png,Real,0.3,Real
+test_dataset/real/real (3540).png,Real,0.4,Real
+test_dataset/real/real (3541).png,Real,0.235,Real
+test_dataset/real/real (3542).png,Real,0.155,Real
+test_dataset/real/real (3547).png,Real,0.005,Real
+test_dataset/real/real (3548).png,Real,0.07,Real
+test_dataset/real/real (3549).png,Real,0.17,Real
+test_dataset/real/real (3550).png,Real,0,Real
+test_dataset/real/real (3551).png,AI,0.545,Real
+test_dataset/real/real (3556).png,Real,0.055,Real
+test_dataset/real/real (3557).png,Real,0.275,Real
+test_dataset/real/real (3558).png,Real,0.3,Real
+test_dataset/real/real (3559).png,Real,0.17,Real
+test_dataset/real/real (3560).png,Real,0.13,Real
+test_dataset/real/real (3565).png,Real,0,Real
+test_dataset/real/real (3566).png,Real,0.11,Real
+test_dataset/real/real (3567).png,Real,0.045,Real
+test_dataset/real/real (3568).png,Real,0.145,Real
+test_dataset/real/real (3569).png,Real,0.115,Real
+test_dataset/real/real (3574).png,Real,0.05,Real
+test_dataset/real/real (3575).png,Real,0.01,Real
+test_dataset/real/real (3576).png,Real,0.035,Real
+test_dataset/real/real (3577).png,Real,0,Real
+test_dataset/real/real (3578).png,Real,0.175,Real
+test_dataset/real/real (3583).png,AI,0.655,Real
+test_dataset/real/real (3584).png,Real,0.12,Real
+test_dataset/real/real (3585).png,Real,0.135,Real
+test_dataset/real/real (3586).png,Real,0.0600000000000001,Real
+test_dataset/real/real (3587).png,Real,0.315,Real
+test_dataset/real/real (3592).png,Real,0.21,Real
+test_dataset/real/real (3593).png,Real,0.005,Real
+test_dataset/real/real (3594).png,Real,0.17,Real
+test_dataset/real/real (3595).png,Real,0.185,Real
+test_dataset/real/real (3596).png,Real,0.065,Real
+test_dataset/real/real (3601).png,Real,0.045,Real
+test_dataset/real/real (3602).png,AI,0.615,Real
+test_dataset/real/real (3603).png,Real,0.115,Real
+test_dataset/real/real (3604).png,Real,0.39,Real
+test_dataset/real/real (3605).png,AI,0.68,Real
+test_dataset/real/real (3610).png,Real,0.005,Real
+test_dataset/real/real (3611).png,Real,0.035,Real
+test_dataset/real/real (3612).png,Real,0.48,Real
+test_dataset/real/real (3613).png,Real,0.115,Real
+test_dataset/real/real (3614).png,Real,0.28,Real
+test_dataset/real/real (3619).png,Real,0.26,Real
+test_dataset/real/real (3620).png,Real,0.145,Real
+test_dataset/real/real (3621).png,Real,0,Real
+test_dataset/real/real (3622).png,Real,0.2,Real
+test_dataset/real/real (3623).png,Real,0.105,Real
+test_dataset/real/real (3628).png,Real,0.01,Real
+test_dataset/real/real (3629).png,Real,0.38,Real
+test_dataset/real/real (3630).png,Real,0.04,Real
+test_dataset/real/real (3631).png,AI,0.58,Real
+test_dataset/real/real (3632).png,Real,0.155,Real
+test_dataset/real/real (3637).png,AI,0.525,Real
+test_dataset/real/real (3638).png,Real,0.025,Real
+test_dataset/real/real (3639).png,Real,0.06,Real
+test_dataset/real/real (3640).png,Real,0.395,Real
+test_dataset/real/real (3641).png,Real,0.15,Real
+test_dataset/real/real (3646).png,Real,0.13,Real
+test_dataset/real/real (3647).png,Real,0.095,Real
+test_dataset/real/real (3648).png,Real,0.105,Real
+test_dataset/real/real (3649).png,Real,0.16,Real
+test_dataset/real/real (3650).png,Real,0.06,Real
+test_dataset/real/real (3655).png,Real,0.14,Real
+test_dataset/real/real (3656).png,Real,0.02,Real
+test_dataset/real/real (3657).png,Real,0.01,Real
+test_dataset/real/real (3658).png,Real,0.07,Real
+test_dataset/real/real (3659).png,Real,0.045,Real
+test_dataset/real/real (3664).png,Real,0.15,Real
+test_dataset/real/real (3665).png,Real,0.05,Real
+test_dataset/real/real (3666).png,Real,0.38,Real
+test_dataset/real/real (3667).png,AI,0.65,Real
+test_dataset/real/real (3668).png,Real,0.39,Real
+test_dataset/real/real (3673).png,Real,0.355,Real
+test_dataset/real/real (3674).png,AI,0.73,Real
+test_dataset/real/real (3675).png,Real,0.025,Real
+test_dataset/real/real (3676).png,Real,0.07,Real
+test_dataset/real/real (3677).png,Real,0.12,Real
+test_dataset/real/real (3682).png,AI,0.595,Real
+test_dataset/real/real (3683).png,Real,0.11,Real
+test_dataset/real/real (3684).png,Real,0.075,Real
+test_dataset/real/real (3685).png,Real,0.11,Real
+test_dataset/real/real (3686).png,Real,0.21,Real
+test_dataset/real/real (3691).png,Real,0.44,Real
+test_dataset/real/real (3692).png,Real,0.045,Real
+test_dataset/real/real (3693).png,Real,0.005,Real
+test_dataset/real/real (3694).png,Real,0.055,Real
+test_dataset/real/real (3695).png,AI,0.594999999999999,Real
+test_dataset/real/real (3700).png,Real,0.205,Real
+test_dataset/real/real (3701).png,AI,0.94,Real
+test_dataset/real/real (3702).png,Real,0.235,Real
+test_dataset/real/real (3703).png,Real,0.03,Real
+test_dataset/real/real (3704).png,Real,0.29,Real
+test_dataset/real/real (3709).png,Real,0.195,Real
+test_dataset/real/real (3710).png,Real,0.015,Real
+test_dataset/real/real (3711).png,Real,0.17,Real
+test_dataset/real/real (3712).png,Real,0.445,Real
+test_dataset/real/real (3713).png,Real,0.175,Real
+test_dataset/real/real (3718).png,Real,0.285,Real
+test_dataset/real/real (3719).png,AI,0.66,Real
+test_dataset/real/real (3720).png,Real,0.005,Real
+test_dataset/real/real (3721).png,Real,0.025,Real
+test_dataset/real/real (3722).png,Real,0.3,Real
+test_dataset/real/real (3727).png,Real,0.06,Real
+test_dataset/real/real (3728).png,Real,0.095,Real
+test_dataset/real/real (3729).png,Real,0,Real
+test_dataset/real/real (3730).png,Real,0.02,Real
+test_dataset/real/real (3731).png,Real,0.02,Real
+test_dataset/real/real (3736).png,Real,0.37,Real
+test_dataset/real/real (3737).png,Real,0.025,Real
+test_dataset/real/real (3738).png,Real,0.19,Real
+test_dataset/real/real (3739).png,AI,0.6,Real
+test_dataset/real/real (3740).png,Real,0.065,Real
+test_dataset/real/real (3745).png,Real,0.17,Real
+test_dataset/real/real (3746).png,Real,0.115,Real
+test_dataset/real/real (3747).png,AI,0.615,Real
+test_dataset/real/real (3748).png,Real,0.005,Real
+test_dataset/real/real (3749).png,Real,0.06,Real
+test_dataset/real/real (3754).png,Real,0.345,Real
+test_dataset/real/real (3755).png,Real,0.39,Real
+test_dataset/real/real (3756).png,AI,0.59,Real
+test_dataset/real/real (3757).png,Real,0.365,Real
+test_dataset/real/real (3758).png,Real,0.345,Real
+test_dataset/real/real (3763).png,Real,0.03,Real
+test_dataset/real/real (3764).png,Real,0.16,Real
+test_dataset/real/real (3765).png,Real,0.015,Real
+test_dataset/real/real (3766).png,Real,0.185,Real
+test_dataset/real/real (3767).png,Real,0,Real
+test_dataset/real/real (3772).png,Real,0.4,Real
+test_dataset/real/real (3773).png,Real,0.16,Real
+test_dataset/real/real (3774).png,Real,0.265,Real
+test_dataset/real/real (3775).png,Real,0.13,Real
+test_dataset/real/real (3776).png,Real,0.275,Real
+test_dataset/real/real (3781).png,Real,0.425,Real
+test_dataset/real/real (3782).png,Real,0.01,Real
+test_dataset/real/real (3783).png,Real,0.025,Real
+test_dataset/real/real (3784).png,AI,0.595,Real
+test_dataset/real/real (3785).png,Real,0.03,Real
+test_dataset/real/real (3790).png,Real,0.28,Real
+test_dataset/real/real (3791).png,Real,0.005,Real
+test_dataset/real/real (3792).png,Real,0.06,Real
+test_dataset/real/real (3793).png,Real,0.02,Real
+test_dataset/real/real (3794).png,Real,0,Real
+test_dataset/real/real (3799).png,Real,0.405,Real
+test_dataset/real/real (3800).png,Real,0.025,Real
+test_dataset/real/real (3801).png,Real,0.025,Real
+test_dataset/real/real (3802).png,Real,0.165,Real
+test_dataset/real/real (3803).png,Real,0.085,Real
+test_dataset/real/real (3808).png,Real,0.215,Real
+test_dataset/real/real (3809).png,Real,0.02,Real
+test_dataset/real/real (3810).png,Real,0.335,Real
+test_dataset/real/real (3811).png,Real,0.45,Real
+test_dataset/real/real (3812).png,Real,0.315,Real
+test_dataset/real/real (3817).png,Real,0.005,Real
+test_dataset/real/real (3818).png,AI,0.615,Real
+test_dataset/real/real (3819).png,Real,0,Real
+test_dataset/real/real (3820).png,Real,0.055,Real
+test_dataset/real/real (3821).png,Real,0.06,Real
+test_dataset/real/real (3826).png,AI,0.53,Real
+test_dataset/real/real (3827).png,Real,0.445,Real
+test_dataset/real/real (3828).png,Real,0.03,Real
+test_dataset/real/real (3829).png,Real,0.03,Real
+test_dataset/real/real (3830).png,AI,0.5,Real
+test_dataset/real/real (3835).png,Real,0.305,Real
+test_dataset/real/real (3836).png,Real,0.035,Real
+test_dataset/real/real (3837).png,Real,0.085,Real
+test_dataset/real/real (3838).png,Real,0.285,Real
+test_dataset/real/real (3839).png,Real,0.455,Real
+test_dataset/real/real (3844).png,Real,0.065,Real
+test_dataset/real/real (3845).png,Real,0.345,Real
+test_dataset/real/real (3846).png,Real,0.14,Real
+test_dataset/real/real (3847).png,Real,0.4,Real
+test_dataset/real/real (3848).png,Real,0.015,Real
+test_dataset/real/real (3853).png,Real,0.34,Real
+test_dataset/real/real (3854).png,Real,0.41,Real
+test_dataset/real/real (3855).png,AI,0.595000000000001,Real
+test_dataset/real/real (3856).png,Real,0.01,Real
+test_dataset/real/real (3857).png,Real,0.065,Real
+test_dataset/real/real (3862).png,Real,0.035,Real
+test_dataset/real/real (3863).png,Real,0.01,Real
+test_dataset/real/real (3864).png,Real,0.14,Real
+test_dataset/real/real (3865).png,Real,0.3,Real
+test_dataset/real/real (3866).png,Real,0.08,Real

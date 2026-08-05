@@ -1,0 +1,667 @@
+%==========================================================================
+%  IEEE Journal-style manuscript (IEEEtran, two-column)  -- FACES DATASET
+%
+%  Reports the measured results of the implemented MATLAB R2025b system on
+%  the 140k Real-and-Fake-Faces corpus, with five handcrafted descriptors
+%  (FFT, PRNU, LBP, GLCM, ELA), validation-tuned Random Forests, and a
+%  ResNet-50 / handcrafted / hybrid comparison.
+%
+%  Build on Overleaf (pdfLaTeX). Upload the results/ PNGs for the figures;
+%  missing files fall back to labelled placeholder boxes.
+%==========================================================================
+\documentclass[journal]{IEEEtran}
+
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{url}
+\usepackage{textcomp}
+\usepackage{xcolor}
+
+% Safe figure inclusion: shows the image if present, else a labelled box.
+\newcommand{\safefig}[3]{%
+  \IfFileExists{#1}{\includegraphics[width=#2]{#1}}{%
+    \fbox{\parbox[c][3.2cm][c]{#2}{\centering\footnotesize\itshape #3}}}}
+
+\begin{document}
+
+\title{Hybrid Feature Fusion for Detection of AI-Generated and Real Face
+Images: A Comparative Study Using ResNet-50, FFT, PRNU, LBP, GLCM, and ELA}
+
+\author{Akash~K~R~and~Jithendra~S~R%
+\thanks{A.~K~R and J.~S~R are with the Department of Studies in Electronics,
+Hassan University (Hemagangothri), Hassan, Karnataka, India. They are
+students of the MSc Electronics (4th Semester) program.}%
+\thanks{This work was carried out under the supervision of
+Prof.~Mahadev~Prasad~M.}}
+
+\markboth{Manuscript -- Detection of AI-Generated and Real Face Images}%
+{Akash~K~R: Hybrid Feature Fusion for AI-Generated Face Detection}
+
+\maketitle
+
+\begin{abstract}
+The rapid maturation of generative adversarial networks (GANs) and diffusion
+models has produced synthetic face imagery of such fidelity that human
+observers and conventional forensic tools can no longer reliably distinguish
+it from authentic photographs, raising pressing concerns for identity
+verification, journalism, and digital evidence. This paper presents a
+comparative framework in which three complementary detection pipelines are
+designed, implemented, and evaluated on a large balanced corpus of
+$140{,}000$ face images, equally divided between real photographs and
+GAN-generated (StyleGAN) faces, using the corpus's native train/validation/
+test partitions. The first pipeline fine-tunes an ImageNet-pretrained
+ResNet-50. The second extracts five handcrafted forensic descriptors---Fast
+Fourier Transform (FFT) spectral features, Photo Response Non-Uniformity
+(PRNU) sensor-noise statistics, Local Binary Patterns (LBP), Gray-Level
+Co-occurrence Matrix (GLCM) texture, and Error Level Analysis (ELA)
+recompression residuals---which are normalized, concatenated into a
+$159$-dimensional vector, and classified with a Random Forest whose size is
+selected on the validation set. The third pipeline performs feature-level
+fusion of the deep and handcrafted representations. On the held-out test set,
+the deep model attains the best performance (accuracy $99.63\%$, AUC
+$0.99995$), with the hybrid model statistically tied ($99.59\%$, AUC
+$0.99980$), while the handcrafted model is far weaker ($75.21\%$, AUC
+$0.832$). The analysis shows that, on a single-generator aligned-face corpus,
+the deep representation is already near-saturated so fusion yields no
+additional gain, and that the handcrafted texture/noise cues separate aligned
+StyleGAN faces poorly. A cross-generator generalization failure is documented
+and discussed as the principal limitation.
+\end{abstract}
+
+\begin{IEEEkeywords}
+AI-generated image detection, fake face detection, deep learning, transfer
+learning, PRNU, error level analysis, handcrafted features, hybrid fusion,
+ResNet-50.
+\end{IEEEkeywords}
+
+%==========================================================================
+\section{Introduction}
+%==========================================================================
+\IEEEPARstart{T}{he} past decade has witnessed an extraordinary advance in
+generative modelling. Beginning with generative adversarial
+networks~\cite{goodfellow2014gan}, operationalized for images by the deep
+convolutional GAN~\cite{radford2016dcgan} and scaled through progressive
+growing~\cite{karras2018progressive} and conditional image-to-image
+translation~\cite{zhu2017cyclegan,choi2018stargan}, and progressing to
+high-resolution face generators such as StyleGAN~\cite{karras2019style} and
+StyleGAN2~\cite{karras2020analyzing}, and more recently diffusion
+models~\cite{ho2020ddpm,rombach2022ldm,dhariwal2021diffusion}, synthetic
+faces have attained a degree of photorealism that routinely deceives the
+human visual system. Web services now let non-experts synthesize convincing
+portraits of people who never existed, furnishing a powerful instrument for
+identity fraud, social-engineering, and disinformation~\cite{verdoliva2020media}.
+
+The reliable discrimination of AI-generated from authentic faces has
+therefore become a central problem in multimedia forensics. The task is
+difficult for several reasons. Modern generators are explicitly optimized to
+reproduce the statistics of natural images, eroding the cues on which
+classical forensic methods depend. The artifacts that betray synthesis are
+subtle, spatially diffuse, and \emph{generator-specific}, so a detector tuned
+to one family of generators may fail on another. Finally, routine
+post-processing such as resizing and recompression attenuates the
+high-frequency traces that many detectors exploit~\cite{marra2018detection}.
+
+Prior work follows two broad directions. Data-driven approaches train deep
+convolutional neural networks (CNNs) directly on pixels and achieve strong
+in-distribution accuracy~\cite{wang2020cnnspot,rossler2019faceforensics}.
+Model-driven approaches engineer explicit forensic features---spectral
+irregularities from up-sampling~\cite{frank2020frequency,durall2020watch},
+sensor-noise fingerprints~\cite{lukas2006digital,cozzolino2020noiseprint},
+co-occurrence texture statistics~\cite{nataraj2019detecting}, or
+recompression residuals via Error Level Analysis~\cite{farid2009jpeg}. Deep
+networks learn rich hierarchical representations but may overfit to
+dataset-specific statistics, whereas handcrafted descriptors are interpretable
+and data-efficient but bounded by the expressiveness of the chosen features.
+This paper studies whether the two paradigms are complementary on a
+large-scale aligned-face corpus.
+
+The principal contributions are as follows. A unified evaluation framework is
+constructed in which a deep transfer-learning detector, a handcrafted forensic
+detector, and a hybrid fusion detector are trained and tested on an identical
+balanced corpus of $140{,}000$ real and StyleGAN-generated faces using its
+native train/validation/test split. A handcrafted pipeline is developed that
+integrates \emph{five} complementary cues---FFT, PRNU, LBP, GLCM, and
+ELA---in a single $159$-dimensional representation. The Random Forest size is
+selected on a dedicated validation partition. The comparative behaviour is
+analyzed, including the observation that fusion does not improve upon a
+near-saturated deep model, and a cross-generator generalization failure is
+documented. An ablation quantifies the contribution of each handcrafted
+descriptor.
+
+The remainder of this paper is organized as follows. Section~II reviews
+related work. Section~III details the dataset, preprocessing, and the three
+pipelines. Section~IV reports results. Section~V discusses the findings and
+the state of the art. Section~VI concludes.
+
+%==========================================================================
+\section{Related Work}
+%==========================================================================
+
+\subsection{CNN-Based Detection Methods}
+Deep convolutional architectures dominate synthetic-image detection. Wang
+\emph{et al.}~\cite{wang2020cnnspot} showed that a ResNet-50 classifier,
+trained on a single GAN with appropriate augmentation, generalizes
+surprisingly well to unseen GANs. R\"ossler
+\emph{et al.}~\cite{rossler2019faceforensics} established FaceForensics++ and
+demonstrated that CNN detectors greatly outperform humans on manipulated
+faces. Scalable backbones ranging from VGG~\cite{simonyan2015vgg} to
+EfficientNet~\cite{tan2019efficientnet} have also been used as detector
+front-ends. Gragnaniello
+\emph{et al.}~\cite{gragnaniello2021gan} reported sharp degradation of such
+detectors under compression and resizing, and Ojha
+\emph{et al.}~\cite{ojha2023universal} argued that features from large
+pretrained backbones generalize better across generative families. For
+diffusion imagery, Corvi \emph{et al.}~\cite{corvi2023detection} and Wang
+\emph{et al.}~\cite{wang2023dire} reported that GAN-trained detectors do not
+transfer reliably to diffusion outputs---a finding directly relevant to the
+present study.
+
+\subsection{Frequency-Domain Approaches}
+The up-convolution operations of generative decoders leave periodic spectral
+artifacts. Frank \emph{et al.}~\cite{frank2020frequency} exposed
+generator-specific fingerprints in the discrete cosine transform; Durall
+\emph{et al.}~\cite{durall2020watch} showed that GANs fail to reproduce the
+spectral power distribution of natural images; and Zhang
+\emph{et al.}~\cite{zhang2019autogan} simulated such artifacts to improve
+robustness. These motivate the FFT descriptor used here.
+
+\subsection{Noise- and Recompression-Based Methods}
+Photo Response Non-Uniformity is a sensor-specific noise fingerprint. Luk\'a\v{s}
+\emph{et al.}~\cite{lukas2006digital} established it as a camera identifier;
+synthetic images, lacking a physical sensor, present a different
+residual. Cozzolino and Verdoliva~\cite{cozzolino2020noiseprint} learned a
+CNN noise residual (\emph{Noiseprint}). Error Level
+Analysis~\cite{farid2009jpeg} re-saves an image at a known JPEG quality and
+measures the per-region recompression error, exposing regions whose
+compression history differs; it is widely used as a lightweight forgery cue.
+The present study adopts residual-based PRNU and ELA descriptors.
+
+\subsection{Texture-Based Methods (LBP and GLCM)}
+The Local Binary Pattern operator of Ojala
+\emph{et al.}~\cite{ojala2002multiresolution} encodes rotation-invariant local
+texture, and the Gray-Level Co-occurrence Matrix of Haralick
+\emph{et al.}~\cite{haralick1973textural} summarizes second-order spatial
+statistics. Nataraj \emph{et al.}~\cite{nataraj2019detecting} showed such cues
+detect GAN images through local pixel correlations, and Liu
+\emph{et al.}~\cite{liu2020global} enhanced global texture representations for
+robust fake-face detection.
+
+\subsection{Hybrid and Fusion Approaches}
+Combining learned and engineered features has attracted growing interest.
+Marra \emph{et al.}~\cite{marra2018detection} and Yu
+\emph{et al.}~\cite{yu2019attributing} showed that GAN pipelines leave
+model-specific fingerprints usable for detection and attribution. Sha
+\emph{et al.}~\cite{sha2023defake} fused image and text embeddings, and
+transformer backbones~\cite{dosovitskiy2021image} have been explored as fusion
+substrates. Public benchmarks such as CIFAKE~\cite{bird2024cifake}, which
+pairs real CIFAR-10 images with Stable-Diffusion counterparts, and the
+million-scale multi-generator GenImage~\cite{zhu2023genimage} increasingly
+anchor cross-generator evaluation. This study contributes a controlled
+analysis of fusing a low-dimensional handcrafted vector with a
+high-dimensional deep embedding on a large aligned-face corpus, showing when
+such fusion does and does not help.
+
+%==========================================================================
+\section{Proposed Methodology}
+%==========================================================================
+An overview of the framework is shown in Fig.~\ref{fig:overview}: a common
+preprocessing front-end feeds three independent pipelines evaluated under an
+identical protocol.
+
+\begin{figure}[!t]
+\centering
+\safefig{results/system_overview.png}{\columnwidth}{Fig.~1 placeholder:
+system-overview diagram (preprocessing $\rightarrow$ three pipelines
+$\rightarrow$ evaluation).}
+\caption{System overview of the three-pipeline comparative framework.}
+\label{fig:overview}
+\end{figure}
+
+\subsection{Dataset Description}
+Experiments use a public corpus of $140{,}000$ face images, balanced between
+$70{,}000$ authentic photographs (high-quality Flickr face
+images~\cite{karras2019style}) and $70{,}000$ GAN-generated faces produced by
+StyleGAN. The corpus ships with disjoint, class-balanced
+train/validation/test partitions of $100{,}000$/$20{,}000$/$20{,}000$ images,
+which are used as provided so that the reported results are directly
+comparable with other work on this benchmark. Summary statistics appear in
+Table~\ref{tab:dataset}. The detector implementation also supports a single
+folder with an internal stratified $80$/$10$/$10$ split; here the dataset's
+native split is used.
+
+\subsection{Preprocessing}
+All images are converted to three-channel RGB, resized to $224\times224$
+pixels to match the ResNet-50 input and to fix the extent over which
+handcrafted descriptors are computed. Pixel intensities are scaled to $[0,1]$
+for the handcrafted pipeline, while the deep pipeline applies the channel-wise
+mean subtraction inherited from ImageNet pretraining. No class-specific
+preprocessing is applied.
+
+\subsection{Pipeline~1: ResNet-50 Transfer Learning}
+ResNet-50~\cite{he2016deep} is adopted with ImageNet weights. Its final
+$1000$-way fully connected layer is replaced, through a layer-substitution
+procedure that avoids manipulating the network connection table, by a new
+two-unit layer followed by softmax; the new head receives an elevated
+learning-rate multiplier. Training uses the Adam optimizer with an initial
+learning rate of $1\times10^{-4}$, five epochs, and a mini-batch size of $16$.
+Validation is performed once per epoch and the parameters with the lowest
+validation loss are retained. Experiments run in MATLAB R2025b with the Deep
+Learning Toolbox on an NVIDIA RTX~3050 6\,GB GPU.
+
+\subsection{Pipeline~2: Handcrafted Feature Extraction}
+Each image is described by five forensic descriptors, each z-score normalized
+independently before concatenation. The \emph{FFT} descriptor ($36$~dims)
+summarizes the radially averaged log-magnitude spectrum and global spectral
+statistics~\cite{frank2020frequency}. The \emph{PRNU} descriptor ($22$~dims)
+is built from moments and a histogram of a denoising
+residual~\cite{lukas2006digital}. The \emph{LBP} descriptor ($59$~dims) is a
+uniform local-binary-pattern histogram~\cite{ojala2002multiresolution}. The
+\emph{GLCM} descriptor ($16$~dims) captures contrast, correlation, energy, and
+homogeneity over four orientations~\cite{haralick1973textural}. The
+\emph{ELA} descriptor ($26$~dims) re-saves the image as JPEG at quality~$90$
+and summarizes the absolute recompression residual through global statistics,
+per-channel means, and a histogram~\cite{farid2009jpeg}. The five groups form
+a $159$-dimensional vector, standardized column-wise with training statistics
+and classified by a Random Forest (TreeBagger). The number of trees is
+selected on the validation set from $\{50,100,200,300\}$; TreeBagger is used
+rather than a boosted ensemble so that an out-of-bag error estimate is
+available.
+
+\subsection{Pipeline~3: Hybrid Fusion}
+The $2048$-dimensional activation of the ResNet-50 global average-pooling
+layer is concatenated with the $159$-dimensional handcrafted vector to form a
+$2207$-dimensional fused descriptor, standardized with training statistics and
+classified by a Random Forest whose size is likewise selected on validation.
+This isolates the effect of fusion while holding the downstream classifier
+fixed.
+
+%==========================================================================
+\section{Experimental Results}
+%==========================================================================
+All pipelines are evaluated on the $20{,}000$-image test partition using
+accuracy, precision, recall, $F_1$, and AUC-ROC, with the AI-generated class
+as positive.
+
+\begin{table}[!t]
+\caption{Dataset Statistics (Native Split)}
+\label{tab:dataset}
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Partition} & \textbf{Real} & \textbf{AI (StyleGAN)} & \textbf{Total}\\
+\midrule
+Training   & 50{,}000 & 50{,}000 & 100{,}000\\
+Validation & 10{,}000 & 10{,}000 & 20{,}000\\
+Test       & 10{,}000 & 10{,}000 & 20{,}000\\
+\midrule
+\textbf{Total} & 70{,}000 & 70{,}000 & 140{,}000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Comparative Performance}
+Table~\ref{tab:compare} reports test-set performance. The fine-tuned ResNet-50
+attains the highest scores (accuracy $99.63\%$, AUC $0.99995$). The hybrid
+model is statistically indistinguishable ($99.59\%$, AUC $0.99980$): on this
+single-generator, tightly aligned corpus the deep representation is already
+near-saturated, so adding the handcrafted features neither helps nor hurts.
+The handcrafted-only model is far weaker ($75.21\%$, AUC $0.832$), confirming
+that texture-, noise-, and recompression-based cues separate aligned StyleGAN
+faces poorly.
+
+\begin{table}[!t]
+\caption{Performance Comparison on the Test Set ($20{,}000$ images)}
+\label{tab:compare}
+\centering
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Pipeline} & \textbf{Acc.} & \textbf{Prec.} & \textbf{Rec.} &
+\textbf{$F_1$} & \textbf{AUC}\\
+& (\%) & (\%) & (\%) & (\%) & \\
+\midrule
+ResNet-50          & \textbf{99.63} & \textbf{99.80} & 99.46 & \textbf{99.63} & \textbf{0.99995}\\
+Handcrafted + RF   & 75.21 & 74.87 & 75.89 & 75.38 & 0.8319\\
+Hybrid (fusion)    & 99.59 & 99.62 & \textbf{99.55} & 99.58 & 0.99980\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Computational cost is summarized in Table~\ref{tab:cost}. The handcrafted
+pipeline trains in minutes and classifies in a fraction of a millisecond;
+fine-tuning ResNet-50 on $100{,}000$ images required about $2.7$~hours. The
+hybrid forest is inexpensive to fit, but its per-image inference is dominated
+by the single ResNet-50 forward pass needed for the deep embedding.
+
+\begin{table}[!t]
+\caption{Training and Inference Cost}
+\label{tab:cost}
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{Pipeline} & \textbf{Training time} & \textbf{Inference (ms/image)}\\
+\midrule
+ResNet-50          & $\approx$9762\,s ($\approx$2.7\,h) & 6.06\\
+Handcrafted + RF   & $\approx$843\,s                    & 0.23\\
+Hybrid (fusion)    & $\approx$1030\,s\textsuperscript{*} & 0.89\\
+\bottomrule
+\multicolumn{3}{l}{\footnotesize \textsuperscript{*}Random Forest only; the
+deep backbone is trained once in Pipeline~1.}
+\end{tabular}
+\end{table}
+
+\subsection{Ablation Study}
+Table~\ref{tab:ablation} reports a Random Forest trained on each handcrafted
+group in isolation and on the full concatenation, on a balanced face subset.
+Among the individual descriptors, LBP is the most discriminative ($69.17\%$,
+AUC $0.751$), followed by FFT ($61.50\%$) and ELA ($61.33\%$), while GLCM
+($58.00\%$) and PRNU ($55.00\%$) are close to chance. Critically, the full
+concatenation reaches only $69.17\%$---no better than LBP alone in accuracy and
+only marginally higher in AUC ($0.760$)---confirming that the handcrafted cues
+are individually weak and largely redundant on aligned StyleGAN faces. (This
+ablation uses a balanced $6{,}000$-image subset for efficiency; the full-data
+handcrafted result, $75.21\%$, is reported in Table~\ref{tab:compare}.)
+
+\begin{table}[!t]
+\caption{Ablation of Individual Handcrafted Descriptors (Faces)}
+\label{tab:ablation}
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{Feature Group} & \textbf{Accuracy (\%)} & \textbf{AUC}\\
+\midrule
+FFT only                     & 61.50 & 0.657\\
+PRNU only                    & 55.00 & 0.565\\
+LBP only                     & \textbf{69.17} & 0.751\\
+GLCM only                    & 58.00 & 0.609\\
+ELA only                     & 61.33 & 0.652\\
+\midrule
+All (FFT+PRNU+LBP+GLCM+ELA)  & \textbf{69.17} & \textbf{0.760}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Confusion and ROC Analysis}
+The confusion matrix of the deep model (Fig.~\ref{fig:cm}) is near-symmetric:
+of $20{,}000$ test images only a few tens are misclassified, and precision and
+recall are both above $99.4\%$. The ROC curves (the hybrid case shown in
+Fig.~\ref{fig:roc}) lie essentially on the upper-left boundary for both the
+deep and hybrid models (AUC $>0.999$), whereas the handcrafted curve is
+markedly lower (AUC $0.832$). Grad-CAM~\cite{selvaraju2017gradcam}
+(Fig.~\ref{fig:gradcam}) indicates the
+network responds to spatially distributed facial regions rather than a single
+localized artifact.
+
+\begin{figure}[!t]
+\centering
+\safefig{results/confusion_resnet50.png}{0.85\columnwidth}{Fig.~2 placeholder:
+confusion matrix of the ResNet-50 detector.}
+\caption{Confusion matrix of the ResNet-50 detector on the test partition.}
+\label{fig:cm}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\safefig{results/roc_hybrid.png}{0.85\columnwidth}{Fig.~3 placeholder: ROC
+curve of the hybrid detector.}
+\caption{Receiver operating characteristic of the hybrid detector
+(AUC $\approx 0.9998$).}
+\label{fig:roc}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\safefig{results/gradcam_resnet50.png}{\columnwidth}{Fig.~4 placeholder:
+Grad-CAM visualization for the ResNet-50 detector.}
+\caption{Grad-CAM visualization of the regions driving the deep decision.}
+\label{fig:gradcam}
+\end{figure}
+
+%==========================================================================
+\section{Discussion}
+%==========================================================================
+
+\subsection{Why Fusion Does Not Help Here}
+On this corpus the deep model is already near-perfect ($99.63\%$), so there is
+almost no error budget for the handcrafted cues to recover; the hybrid model is
+therefore statistically tied rather than better. This contrasts with a
+broader, multi-generator image corpus, on which the same fusion strategy
+produced a small but consistent gain over the deep model in our earlier
+experiments---indicating that the value of handcrafted fusion is greatest when
+the deep model is \emph{not} already saturated and when the data spans
+multiple generators.
+
+\subsection{Weakness of Handcrafted Cues on Aligned Faces}
+The handcrafted pipeline reaches only $75.21\%$. StyleGAN faces are smooth,
+high-quality, and---like the real FFHQ faces---tightly cropped and aligned, so
+the distributions of spectral, sensor-noise, texture, and recompression
+statistics overlap heavily between the two classes. The ablation
+(Table~\ref{tab:ablation}) shows that no single descriptor is individually
+strong on faces, and ELA in particular contributes little because both classes
+share a similar JPEG history. The deep network, by contrast, learns the subtle
+generator-specific structure that these fixed descriptors cannot capture.
+
+\subsection{Cross-Generator Generalization (Principal Limitation)}
+The most important limitation is that the detector learns a
+\emph{generator-specific} fingerprint rather than a universal notion of
+``AI-generated.'' Trained on StyleGAN faces, the model confidently
+misclassified a \emph{diffusion}-generated face as real (positive-class
+probability $\approx 0$): the diffusion image lacks the StyleGAN artifacts the
+network keys on. Non-face images are likewise out of distribution. This mirrors
+reports that GAN-trained detectors collapse on diffusion
+content~\cite{corvi2023detection,wang2023dire,gragnaniello2021gan} and implies
+that practical deployment requires training data spanning the generators and
+domains to be covered, together with post-processing-aware augmentation.
+
+\subsection{Comparison with the State of the Art}
+The near-ceiling accuracy of a fine-tuned ResNet-50 on a single-generator face
+benchmark is consistent with~\cite{wang2020cnnspot}. The fragility of
+handcrafted cues under aligned, recompressed faces echoes the critical
+analyses of~\cite{gragnaniello2021gan}, and the cross-generator gap aligns with
+universal-detector studies~\cite{ojha2023universal} and diffusion-specific
+work~\cite{wang2023dire,corvi2023detection}.
+
+%==========================================================================
+\section{Conclusion}
+%==========================================================================
+This paper compared three pipelines---ResNet-50 transfer learning, a
+handcrafted detector fusing FFT, PRNU, LBP, GLCM, and ELA, and a hybrid
+detector---for distinguishing real from StyleGAN-generated faces on a balanced
+$140{,}000$-image benchmark with native train/validation/test splits and
+validation-selected forest sizes. The deep model achieved the strongest result
+($99.63\%$ accuracy, AUC $0.99995$); the hybrid model was statistically tied;
+and the handcrafted model, while interpretable and extremely fast, reached only
+$75.21\%$, because texture-, noise-, and recompression-based cues separate
+aligned StyleGAN faces poorly. The chief limitation is cross-generator
+generalization: a StyleGAN-trained detector does not transfer to diffusion
+faces or to non-face images. Future work will train on multiple generators and
+domains, add post-processing-aware augmentation, explore transformer-based
+fusion~\cite{dosovitskiy2021image} with attention-weighted feature
+combination, and optimize the most accurate pipeline for real-time deployment.
+
+%==========================================================================
+\section*{Acknowledgment}
+%==========================================================================
+The authors gratefully acknowledge Prof.~Mahadev~Prasad~M, Department of
+Studies in Electronics, Hassan University (Hemagangothri), Hassan, Karnataka,
+India, for his valuable guidance and
+supervision throughout this work.
+
+%==========================================================================
+\begin{thebibliography}{37}
+\bibitem{goodfellow2014gan}
+I.~J.~Goodfellow \emph{et al.}, ``Generative adversarial nets,'' in
+\emph{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol.~27, 2014,
+pp.~2672--2680.
+
+\bibitem{radford2016dcgan}
+A.~Radford, L.~Metz, and S.~Chintala, ``Unsupervised representation learning
+with deep convolutional generative adversarial networks,'' in
+\emph{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2016.
+
+\bibitem{karras2018progressive}
+T.~Karras, T.~Aila, S.~Laine, and J.~Lehtinen, ``Progressive growing of GANs
+for improved quality, stability, and variation,'' in
+\emph{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2018.
+
+\bibitem{zhu2017cyclegan}
+J.-Y.~Zhu, T.~Park, P.~Isola, and A.~A.~Efros, ``Unpaired image-to-image
+translation using cycle-consistent adversarial networks,'' in
+\emph{Proc. IEEE Int. Conf. Comput. Vis. (ICCV)}, 2017, pp.~2223--2232, doi:~10.1109/ICCV.2017.244.
+
+\bibitem{choi2018stargan}
+Y.~Choi \emph{et al.}, ``StarGAN: Unified generative adversarial networks for
+multi-domain image-to-image translation,'' in
+\emph{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2018,
+pp.~8789--8797, doi:~10.1109/CVPR.2018.00916.
+
+\bibitem{karras2019style}
+T.~Karras, S.~Laine, and T.~Aila, ``A style-based generator architecture for
+generative adversarial networks,'' in \emph{Proc. IEEE/CVF CVPR}, 2019,
+pp.~4401--4410, doi:~10.1109/CVPR.2019.00453.
+
+\bibitem{karras2020analyzing}
+T.~Karras \emph{et al.}, ``Analyzing and improving the image quality of
+StyleGAN,'' in \emph{Proc. IEEE/CVF CVPR}, 2020, pp.~8110--8119, doi:~10.1109/CVPR42600.2020.00813.
+
+\bibitem{ho2020ddpm}
+J.~Ho, A.~Jain, and P.~Abbeel, ``Denoising diffusion probabilistic models,''
+in \emph{Proc. NeurIPS}, vol.~33, 2020, pp.~6840--6851.
+
+\bibitem{dhariwal2021diffusion}
+P.~Dhariwal and A.~Nichol, ``Diffusion models beat GANs on image synthesis,''
+in \emph{Proc. NeurIPS}, vol.~34, 2021, pp.~8780--8794.
+
+\bibitem{rombach2022ldm}
+R.~Rombach, A.~Blattmann, D.~Lorenz, P.~Esser, and B.~Ommer,
+``High-resolution image synthesis with latent diffusion models,'' in
+\emph{Proc. IEEE/CVF CVPR}, 2022, pp.~10684--10695, doi:~10.1109/CVPR52688.2022.01042.
+
+\bibitem{simonyan2015vgg}
+K.~Simonyan and A.~Zisserman, ``Very deep convolutional networks for
+large-scale image recognition,'' in \emph{Proc. ICLR}, 2015.
+
+\bibitem{he2016deep}
+K.~He, X.~Zhang, S.~Ren, and J.~Sun, ``Deep residual learning for image
+recognition,'' in \emph{Proc. IEEE CVPR}, 2016, pp.~770--778, doi:~10.1109/CVPR.2016.90.
+
+\bibitem{tan2019efficientnet}
+M.~Tan and Q.~V.~Le, ``EfficientNet: Rethinking model scaling for
+convolutional neural networks,'' in \emph{Proc. Int. Conf. Mach. Learn.
+(ICML)}, 2019, pp.~6105--6114.
+
+\bibitem{dosovitskiy2021image}
+A.~Dosovitskiy \emph{et al.}, ``An image is worth 16$\times$16 words:
+Transformers for image recognition at scale,'' in \emph{Proc. ICLR}, 2021.
+
+\bibitem{marra2018detection}
+F.~Marra, D.~Gragnaniello, D.~Cozzolino, and L.~Verdoliva, ``Detection of
+GAN-generated fake images over social networks,'' in \emph{Proc. IEEE MIPR},
+2018, pp.~384--389, doi:~10.1109/MIPR.2018.00084.
+
+\bibitem{yu2019attributing}
+N.~Yu, L.~S.~Davis, and M.~Fritz, ``Attributing fake images to GANs: Learning
+and analyzing GAN fingerprints,'' in \emph{Proc. IEEE/CVF ICCV}, 2019,
+pp.~7556--7566, doi:~10.1109/ICCV.2019.00765.
+
+\bibitem{wang2020cnnspot}
+S.-Y.~Wang, O.~Wang, R.~Zhang, A.~Owens, and A.~A.~Efros, ``CNN-generated
+images are surprisingly easy to spot\ldots for now,'' in
+\emph{Proc. IEEE/CVF CVPR}, 2020, pp.~8695--8704, doi:~10.1109/CVPR42600.2020.00872.
+
+\bibitem{gragnaniello2021gan}
+D.~Gragnaniello, D.~Cozzolino, F.~Marra, G.~Poggi, and L.~Verdoliva, ``Are GAN
+generated images easy to detect? A critical analysis of the
+state-of-the-art,'' in \emph{Proc. IEEE ICME}, 2021, pp.~1--6, doi:~10.1109/ICME51207.2021.9428429.
+
+\bibitem{ojha2023universal}
+U.~Ojha, Y.~Li, and Y.~J.~Lee, ``Towards universal fake image detectors that
+generalize across generative models,'' in \emph{Proc. IEEE/CVF CVPR}, 2023,
+pp.~24480--24489, doi:~10.1109/CVPR52729.2023.02345.
+
+\bibitem{zhang2019autogan}
+X.~Zhang, S.~Karaman, and S.-F.~Chang, ``Detecting and simulating artifacts in
+GAN fake images,'' in \emph{Proc. IEEE Int. Workshop Inf. Forensics Security
+(WIFS)}, 2019, pp.~1--6, doi:~10.1109/WIFS47025.2019.9035107.
+
+\bibitem{frank2020frequency}
+J.~Frank \emph{et al.}, ``Leveraging frequency analysis for deep fake image
+recognition,'' in \emph{Proc. ICML}, 2020, pp.~3247--3258.
+
+\bibitem{durall2020watch}
+R.~Durall, M.~Keuper, and J.~Keuper, ``Watch your up-convolution: CNN based
+generative deep neural networks are failing to reproduce spectral
+distributions,'' in \emph{Proc. IEEE/CVF CVPR}, 2020, pp.~7887--7896, doi:~10.1109/CVPR42600.2020.00791.
+
+\bibitem{wang2023dire}
+Z.~Wang \emph{et al.}, ``DIRE for diffusion-generated image detection,'' in
+\emph{Proc. IEEE/CVF ICCV}, 2023, pp.~22445--22455, doi:~10.1109/ICCV51070.2023.02051.
+
+\bibitem{corvi2023detection}
+R.~Corvi \emph{et al.}, ``On the detection of synthetic images generated by
+diffusion models,'' in \emph{Proc. IEEE ICASSP}, 2023, pp.~1--5, doi:~10.1109/ICASSP49357.2023.10095167.
+
+\bibitem{sha2023defake}
+Z.~Sha, Z.~Li, N.~Yu, and Y.~Zhang, ``DE-FAKE: Detection and attribution of
+fake images generated by text-to-image generation models,'' in
+\emph{Proc. ACM CCS}, 2023, pp.~3418--3432, doi:~10.1145/3576915.3616588.
+
+\bibitem{lukas2006digital}
+J.~Luk\'a\v{s}, J.~Fridrich, and M.~Goljan, ``Digital camera identification
+from sensor pattern noise,'' \emph{IEEE Trans. Inf. Forensics Security},
+vol.~1, no.~2, pp.~205--214, 2006, doi:~10.1109/TIFS.2006.873602.
+
+\bibitem{cozzolino2020noiseprint}
+D.~Cozzolino and L.~Verdoliva, ``Noiseprint: A CNN-based camera model
+fingerprint,'' \emph{IEEE Trans. Inf. Forensics Security}, vol.~15,
+pp.~144--159, 2020, doi:~10.1109/TIFS.2019.2916364.
+
+\bibitem{haralick1973textural}
+R.~M.~Haralick, K.~Shanmugam, and I.~Dinstein, ``Textural features for image
+classification,'' \emph{IEEE Trans. Syst., Man, Cybern.}, vol.~SMC-3, no.~6,
+pp.~610--621, 1973, doi:~10.1109/TSMC.1973.4309314.
+
+\bibitem{ojala2002multiresolution}
+T.~Ojala, M.~Pietik\"ainen, and T.~M\"aenp\"a\"a, ``Multiresolution gray-scale
+and rotation invariant texture classification with local binary patterns,''
+\emph{IEEE Trans. Pattern Anal. Mach. Intell.}, vol.~24, no.~7,
+pp.~971--987, 2002, doi:~10.1109/TPAMI.2002.1017623.
+
+\bibitem{nataraj2019detecting}
+L.~Nataraj \emph{et al.}, ``Detecting GAN generated fake images using
+co-occurrence matrices,'' \emph{Electron. Imaging}, vol.~2019, no.~5,
+pp.~532-1--532-7, 2019, doi:~10.2352/ISSN.2470-1173.2019.5.MWSF-532.
+
+\bibitem{liu2020global}
+Z.~Liu, X.~Qi, and P.~H.~S.~Torr, ``Global texture enhancement for fake face
+detection in the wild,'' in \emph{Proc. IEEE/CVF CVPR}, 2020, pp.~8060--8069, doi:~10.1109/CVPR42600.2020.00808.
+
+\bibitem{rossler2019faceforensics}
+A.~R\"ossler \emph{et al.}, ``FaceForensics++: Learning to detect manipulated
+facial images,'' in \emph{Proc. IEEE/CVF ICCV}, 2019, pp.~1--11, doi:~10.1109/ICCV.2019.00009.
+
+\bibitem{verdoliva2020media}
+L.~Verdoliva, ``Media forensics and deepfakes: An overview,'' \emph{IEEE
+J. Sel. Topics Signal Process.}, vol.~14, no.~5, pp.~910--932, 2020, doi:~10.1109/JSTSP.2020.3002101.
+
+\bibitem{bird2024cifake}
+J.~J.~Bird and A.~Lotfi, ``CIFAKE: Image classification and explainable
+identification of AI-generated synthetic images,'' \emph{IEEE Access},
+vol.~12, pp.~15642--15650, 2024, doi:~10.1109/ACCESS.2024.3356122.
+
+\bibitem{zhu2023genimage}
+M.~Zhu \emph{et al.}, ``GenImage: A million-scale benchmark for detecting
+AI-generated image,'' in \emph{Proc. NeurIPS}, vol.~36, 2023.
+
+\bibitem{selvaraju2017gradcam}
+R.~R.~Selvaraju \emph{et al.}, ``Grad-CAM: Visual explanations from deep
+networks via gradient-based localization,'' in \emph{Proc. IEEE ICCV}, 2017,
+pp.~618--626, doi:~10.1109/ICCV.2017.74.
+
+\bibitem{farid2009jpeg}
+H.~Farid, ``Exposing digital forgeries from JPEG ghosts,'' \emph{IEEE Trans.
+Inf. Forensics Security}, vol.~4, no.~1, pp.~154--160, 2009, doi:~10.1109/TIFS.2009.2012215.
+\end{thebibliography}
+
+\end{document}

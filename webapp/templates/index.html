@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- responsive viewport so the layout adapts to phones/tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Generated Image Detector</title>
+
+  <!-- url_for keeps links correct regardless of how Flask is mounted -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <h1>AI-Generated Image Detector</h1>
+    <p class="subtitle">
+      Upload an image to check whether it is a real photograph or
+      AI-generated. Analysed by ResNet-50, handcrafted forensic features, and
+      a hybrid fusion model.
+    </p>
+  </header>
+
+  <!-- ===================== Main card ===================== -->
+  <main class="container">
+    <section class="card">
+
+      <!-- Drag-and-drop / click-to-browse upload zone -->
+      <div id="dropZone" class="drop-zone" tabindex="0"
+           aria-label="Image upload area">
+        <input type="file" id="fileInput" accept="image/*" hidden />
+        <div class="drop-inner">
+          <div class="drop-icon">⬆</div>
+          <p class="drop-text"><strong>Drag &amp; drop</strong> an image here</p>
+          <p class="drop-sub">or <span class="link">click to browse</span></p>
+          <p class="drop-hint">PNG, JPG, BMP, WEBP &middot; up to 16&nbsp;MB</p>
+        </div>
+      </div>
+
+      <!-- Live preview of the chosen image (hidden until one is selected) -->
+      <div id="previewWrap" class="preview-wrap hidden">
+        <img id="previewImg" class="preview-img" alt="Selected image preview" />
+        <button id="resetBtn" type="button" class="reset-btn">
+          Choose another image
+        </button>
+      </div>
+
+      <!-- Loading spinner shown while the model runs -->
+      <div id="loader" class="loader hidden" role="status" aria-live="polite">
+        <div class="spinner"></div>
+        <p>Analysing image…</p>
+      </div>
+
+      <!-- Error message area -->
+      <div id="errorBox" class="error-box hidden" role="alert"></div>
+
+      <!-- ===================== Results ===================== -->
+      <div id="result" class="result hidden" aria-live="polite">
+
+        <!-- Verdict badge (green = Real, red = AI-Generated) -->
+        <div class="verdict-row">
+          <span class="verdict-label">Verdict:</span>
+          <span id="verdictBadge" class="badge">—</span>
+        </div>
+
+        <!-- Shown only when the backend is in mock/demo mode -->
+        <div id="mockNote" class="mock-note hidden">
+          Demo mode — this result is fabricated (MATLAB model not connected).
+        </div>
+
+        <!-- Confidence percentage bar -->
+        <div class="confidence-block">
+          <div class="confidence-head">
+            <span>Confidence</span>
+            <span id="confValue">0%</span>
+          </div>
+          <div class="confidence-track">
+            <div id="confBar" class="confidence-fill" style="width:0%"></div>
+          </div>
+        </div>
+
+        <!-- Per-pipeline breakdown table -->
+        <table class="pipeline-table">
+          <thead>
+            <tr><th>Pipeline</th><th>Prediction</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ResNet-50</td>
+              <td><span id="resnetCell" class="pill">—</span></td>
+            </tr>
+            <tr>
+              <td>Handcrafted (FFT+PRNU+LBP+GLCM)</td>
+              <td><span id="handcraftedCell" class="pill">—</span></td>
+            </tr>
+            <tr>
+              <td>Hybrid Fusion</td>
+              <td><span id="hybridCell" class="pill">—</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+
+    <footer class="site-footer">
+      <p>Educational project &middot; results are probabilistic and not a
+         guarantee of authenticity.</p>
+    </footer>
+  </main>
+
+  <!-- defer = run after HTML is parsed -->
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</body>
+</html>
